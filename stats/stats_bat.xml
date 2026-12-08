@@ -1,4 +1,4 @@
-<Stats deaths="822" kills="60" player_kills="1" player_projectile_count="0" >
+<Stats deaths="824" kills="60" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="7" >
     </E>
@@ -43,6 +43,8 @@
     <E key="firebug | $damage_melee" value="2" >
     </E>
     <E key="forsaken_eye | $damage_projectile" value="1" >
+    </E>
+    <E key="hardmod_mummy | $damage_melee" value="2" >
     </E>
     <E key="homunculus | $damage_projectile" value="1" >
     </E>

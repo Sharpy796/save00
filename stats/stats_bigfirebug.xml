@@ -1,4 +1,4 @@
-<Stats deaths="171" kills="37" player_kills="0" player_projectile_count="0" >
+<Stats deaths="172" kills="37" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="1" >
     </E>
@@ -10,7 +10,7 @@
     </E>
     <E key="NULL | $damage_physicshit" value="7" >
     </E>
-    <E key="NULL | $damage_water" value="2" >
+    <E key="NULL | $damage_water" value="3" >
     </E>
     <E key="NULL | damage from material: (Vanilla) Water" value="2" >
     </E>

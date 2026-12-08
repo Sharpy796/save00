@@ -1,4 +1,4 @@
-<Stats deaths="3332" kills="75" player_kills="0" player_projectile_count="0" >
+<Stats deaths="3336" kills="75" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -56,7 +56,7 @@
     </E>
     <E key="alien | $damage_projectile" value="2" >
     </E>
-    <E key="ant | $damage_melee" value="7" >
+    <E key="ant | $damage_melee" value="8" >
     </E>
     <E key="ant_fire | $damage_fire" value="9" >
     </E>
@@ -460,7 +460,7 @@
     </E>
     <E key="worm | worm bite" value="10" >
     </E>
-    <E key="worm_big | worm bite" value="46" >
+    <E key="worm_big | worm bite" value="49" >
     </E>
     <E key="worm_fungal | worm bite" value="2" >
     </E>
