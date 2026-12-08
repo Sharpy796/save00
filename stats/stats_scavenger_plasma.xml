@@ -1,4 +1,4 @@
-<Stats deaths="96" kills="53" player_kills="0" player_projectile_count="0" >
+<Stats deaths="97" kills="55" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="1" >
     </E>
@@ -19,6 +19,8 @@
     <E key="NULL | damage from material: (Vanilla) freezing vapour" value="3" >
     </E>
     <E key="NULL | damage from material: (Vanilla) lava" value="4" >
+    </E>
+    <E key="NULL | damage from material: acid" value="1" >
     </E>
     <E key="boss_pit | $damage_projectile" value="1" >
     </E>
@@ -83,6 +85,8 @@
     <E key="bubble_liquid" value="6" >
     </E>
     <E key="ceiling_fungus_minion" value="2" >
+    </E>
+    <E key="eye" value="2" >
     </E>
     <E key="fish" value="2" >
     </E>

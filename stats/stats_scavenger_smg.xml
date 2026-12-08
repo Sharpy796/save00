@@ -1,4 +1,4 @@
-<Stats deaths="1252" kills="192" player_kills="1" player_projectile_count="0" >
+<Stats deaths="1255" kills="192" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -30,7 +30,7 @@
     </E>
     <E key="NULL | damage from material: freezing liquid" value="2" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="50" >
+    <E key="NULL | damage from material: freezing vapour" value="51" >
     </E>
     <E key="bigzombie | $damage_explosion" value="1" >
     </E>
@@ -69,6 +69,8 @@
     <E key="graham_miner_gasser | $damage_radioactive" value="2" >
     </E>
     <E key="homunculus | $damage_projectile" value="2" >
+    </E>
+    <E key="icemage | $damage_explosion" value="2" >
     </E>
     <E key="icemage2 | $damage_explosion" value="2" >
     </E>

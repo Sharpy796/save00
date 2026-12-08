@@ -1,4 +1,4 @@
-<Stats deaths="259" kills="63" player_kills="0" player_projectile_count="0" >
+<Stats deaths="260" kills="67" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="27" >
     </E>
@@ -38,10 +38,12 @@
     </E>
     <E key="player_rng_items | $damage_projectile" value="1" >
     </E>
-    <E key="worm_big | worm bite" value="2" >
+    <E key="worm_big | worm bite" value="3" >
     </E>
   </death_map>
   <kill_map>
+    <E key="bouncer" value="1" >
+    </E>
     <E key="coldshot_BoC_weak" value="7" >
     </E>
     <E key="gazer_greater_cold" value="6" >
@@ -54,7 +56,11 @@
     </E>
     <E key="rat" value="14" >
     </E>
+    <E key="scavenger_grenade" value="1" >
+    </E>
     <E key="scavenger_laser" value="1" >
+    </E>
+    <E key="scavenger_smg" value="2" >
     </E>
     <E key="scorpion" value="2" >
     </E>

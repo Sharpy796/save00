@@ -1,10 +1,10 @@
-<Stats deaths="382" kills="34" player_kills="0" player_projectile_count="0" >
+<Stats deaths="383" kills="34" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="9" >
     </E>
     <E key="NULL | $damage_explosion" value="52" >
     </E>
-    <E key="NULL | $damage_physicshit" value="26" >
+    <E key="NULL | $damage_physicshit" value="27" >
     </E>
     <E key="NULL | $damage_plasmabeam" value="5" >
     </E>

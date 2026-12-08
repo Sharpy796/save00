@@ -1,4 +1,4 @@
-<Stats deaths="2643" kills="0" player_kills="0" player_projectile_count="0" >
+<Stats deaths="2681" kills="0" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="2" >
     </E>
@@ -58,6 +58,8 @@
     </E>
     <E key="necromancer_super | $damage_projectile" value="3" >
     </E>
+    <E key="orb_laseremitter_small | $damage_plasmabeam" value="1" >
+    </E>
     <E key="player | " value="4" >
     </E>
     <E key="player | $action_black_hole_giga" value="15" >
@@ -80,7 +82,7 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="228" >
+    <E key="player | $damage_projectile" value="235" >
     </E>
     <E key="player | $damage_radioactive" value="17" >
     </E>
@@ -97,6 +99,10 @@
     <E key="puffer | $damage_projectile" value="1" >
     </E>
     <E key="rat | $damage_melee" value="10" >
+    </E>
+    <E key="scavenger_leader | $damage_explosion" value="10" >
+    </E>
+    <E key="scavenger_leader | $damage_projectile" value="3" >
     </E>
     <E key="scavenger_plasma | $damage_projectile" value="2" >
     </E>
@@ -120,7 +126,7 @@
     </E>
     <E key="wizard_tele | $damage_projectile" value="2" >
     </E>
-    <E key="workshop_areadamage | $damage_holy_mountains_curse" value="1557" >
+    <E key="workshop_areadamage | $damage_holy_mountains_curse" value="1574" >
     </E>
     <E key="worm | worm bite" value="3" >
     </E>

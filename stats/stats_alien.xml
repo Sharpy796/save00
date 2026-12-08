@@ -1,4 +1,4 @@
-<Stats deaths="22" kills="6" player_kills="0" player_projectile_count="0" >
+<Stats deaths="24" kills="8" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="1" >
     </E>
@@ -16,10 +16,12 @@
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="10" >
+    <E key="player | $damage_projectile" value="12" >
     </E>
   </death_map>
   <kill_map>
+    <E key="egg_hollow" value="2" >
+    </E>
     <E key="fungus_smoking_creep" value="1" >
     </E>
     <E key="hiisi_thief" value="1" >

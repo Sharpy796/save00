@@ -1,4 +1,4 @@
-<Stats deaths="650" kills="3" player_kills="0" player_projectile_count="0" >
+<Stats deaths="652" kills="3" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="11" >
     </E>
@@ -21,6 +21,8 @@
     <E key="NULL | damage from material: (Vanilla) acid" value="50" >
     </E>
     <E key="NULL | damage from material: (Vanilla) toxic rock" value="9" >
+    </E>
+    <E key="NULL | damage from material: Water" value="2" >
     </E>
     <E key="alien | $damage_projectile" value="1" >
     </E>

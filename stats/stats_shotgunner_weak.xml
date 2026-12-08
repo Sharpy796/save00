@@ -1,18 +1,18 @@
-<Stats deaths="313" kills="245" player_kills="1" player_projectile_count="0" >
+<Stats deaths="322" kills="248" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
     <E key="NULL | " value="6" >
     </E>
-    <E key="NULL | $damage_drowning" value="19" >
+    <E key="NULL | $damage_drowning" value="20" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="26" >
+    <E key="NULL | $damage_explosion" value="27" >
     </E>
     <E key="NULL | $damage_fire" value="26" >
     </E>
-    <E key="NULL | $damage_physicshit" value="20" >
+    <E key="NULL | $damage_physicshit" value="21" >
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
@@ -46,7 +46,7 @@
     </E>
     <E key="player | $damage_fire" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="104" >
+    <E key="player | $damage_projectile" value="110" >
     </E>
     <E key="player | $damage_slice" value="12" >
     </E>
@@ -88,17 +88,17 @@
     </E>
     <E key="larva_crawler" value="1" >
     </E>
-    <E key="longleg" value="27" >
+    <E key="longleg" value="28" >
     </E>
     <E key="miner_weak" value="1" >
     </E>
     <E key="player" value="1" >
     </E>
-    <E key="poring" value="2" >
+    <E key="poring" value="3" >
     </E>
     <E key="shotgunner_weak" value="1" >
     </E>
-    <E key="skeleton" value="33" >
+    <E key="skeleton" value="34" >
     </E>
     <E key="slimeshooter_weak" value="11" >
     </E>

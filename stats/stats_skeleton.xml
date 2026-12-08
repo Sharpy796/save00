@@ -1,10 +1,10 @@
-<Stats deaths="392" kills="16" player_kills="0" player_projectile_count="0" >
+<Stats deaths="406" kills="17" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="21" >
     </E>
     <E key="NULL | $damage_electricity" value="5" >
     </E>
-    <E key="NULL | $damage_explosion" value="28" >
+    <E key="NULL | $damage_explosion" value="29" >
     </E>
     <E key="NULL | $damage_fire" value="15" >
     </E>
@@ -42,7 +42,7 @@
     </E>
     <E key="hazmat | $damage_melee" value="6" >
     </E>
-    <E key="hiisi_thief | $damage_melee" value="1" >
+    <E key="hiisi_thief | $damage_melee" value="2" >
     </E>
     <E key="hisii_minecart_tnt | $damage_explosion" value="1" >
     </E>
@@ -54,9 +54,9 @@
     </E>
     <E key="longleg | $damage_melee" value="3" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="33" >
+    <E key="miner_weak | $damage_explosion" value="36" >
     </E>
-    <E key="miner_weak | $damage_melee" value="21" >
+    <E key="miner_weak | $damage_melee" value="23" >
     </E>
     <E key="miner_weak | $damage_projectile" value="1" >
     </E>
@@ -68,7 +68,7 @@
     </E>
     <E key="player | $damage_fire" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="97" >
+    <E key="player | $damage_projectile" value="102" >
     </E>
     <E key="player | $damage_slice" value="21" >
     </E>
@@ -86,7 +86,7 @@
     </E>
     <E key="shotgunner_weak | $damage_melee" value="5" >
     </E>
-    <E key="shotgunner_weak | $damage_projectile" value="28" >
+    <E key="shotgunner_weak | $damage_projectile" value="29" >
     </E>
     <E key="skeleton | $damage_explosion" value="1" >
     </E>
@@ -106,6 +106,8 @@
     </E>
     <E key="stone_crab | $damage_melee" value="1" >
     </E>
+    <E key="toxicmage2 | $damage_projectile" value="1" >
+    </E>
     <E key="watermage | $damage_projectile" value="1" >
     </E>
     <E key="worm | worm bite" value="3" >
@@ -118,7 +120,7 @@
   <kill_map>
     <E key="conduit" value="1" >
     </E>
-    <E key="eye_bat" value="6" >
+    <E key="eye_bat" value="7" >
     </E>
     <E key="longleg" value="3" >
     </E>

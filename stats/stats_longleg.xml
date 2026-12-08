@@ -1,4 +1,4 @@
-<Stats deaths="2810" kills="51" player_kills="1" player_projectile_count="0" >
+<Stats deaths="2835" kills="51" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="5" >
     </E>
@@ -8,13 +8,13 @@
     </E>
     <E key="NULL | $damage_electricity" value="19" >
     </E>
-    <E key="NULL | $damage_explosion" value="172" >
+    <E key="NULL | $damage_explosion" value="174" >
     </E>
-    <E key="NULL | $damage_fire" value="278" >
+    <E key="NULL | $damage_fire" value="282" >
     </E>
     <E key="NULL | $damage_melee" value="9" >
     </E>
-    <E key="NULL | $damage_physicshit" value="96" >
+    <E key="NULL | $damage_physicshit" value="97" >
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
@@ -50,7 +50,7 @@
     </E>
     <E key="NULL | damage from material: lava" value="11" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="3" >
+    <E key="NULL | damage from material: toxic gas" value="6" >
     </E>
     <E key="NULL | damage from material: toxic rock" value="14" >
     </E>
@@ -78,7 +78,7 @@
     </E>
     <E key="chainsawer | Minced!" value="6" >
     </E>
-    <E key="conduit | $damage_melee" value="6" >
+    <E key="conduit | $damage_melee" value="10" >
     </E>
     <E key="crawler | $damage_projectile" value="9" >
     </E>
@@ -140,7 +140,7 @@
     </E>
     <E key="miner_boss | $damage_melee" value="1" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="17" >
+    <E key="miner_weak | $damage_explosion" value="20" >
     </E>
     <E key="miner_weak | $damage_melee" value="9" >
     </E>
@@ -168,7 +168,7 @@
     </E>
     <E key="player | $damage_melee" value="6" >
     </E>
-    <E key="player | $damage_projectile" value="1072" >
+    <E key="player | $damage_projectile" value="1079" >
     </E>
     <E key="player | $damage_rock_curse" value="88" >
     </E>
@@ -202,7 +202,7 @@
     </E>
     <E key="shotgunner_weak | $damage_melee" value="11" >
     </E>
-    <E key="shotgunner_weak | $damage_projectile" value="16" >
+    <E key="shotgunner_weak | $damage_projectile" value="17" >
     </E>
     <E key="singularity | " value="1" >
     </E>
