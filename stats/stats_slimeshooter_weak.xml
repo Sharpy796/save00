@@ -1,4 +1,4 @@
-<Stats deaths="247" kills="69" player_kills="0" player_projectile_count="0" >
+<Stats deaths="303" kills="73" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="2" >
     </E>
@@ -6,37 +6,37 @@
     </E>
     <E key="NULL | $damage_electricity" value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="8" >
+    <E key="NULL | $damage_explosion" value="10" >
     </E>
-    <E key="NULL | $damage_fire" value="26" >
+    <E key="NULL | $damage_fire" value="34" >
     </E>
     <E key="NULL | $damage_melee" value="2" >
     </E>
-    <E key="NULL | $damage_physicshit" value="12" >
+    <E key="NULL | $damage_physicshit" value="13" >
     </E>
     <E key="longleg | $damage_melee" value="2" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="7" >
+    <E key="miner_weak | $damage_explosion" value="8" >
     </E>
-    <E key="miner_weak | $damage_melee" value="2" >
+    <E key="miner_weak | $damage_melee" value="5" >
     </E>
     <E key="player | " value="2" >
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
-    <E key="player | $damage_explosion" value="1" >
+    <E key="player | $damage_explosion" value="10" >
     </E>
     <E key="player | $damage_fire" value="1" >
     </E>
     <E key="player | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="97" >
+    <E key="player | $damage_projectile" value="118" >
     </E>
-    <E key="player | $damage_slice" value="17" >
+    <E key="player | $damage_slice" value="21" >
     </E>
     <E key="player_rng_items | $damage_explosion" value="3" >
     </E>
-    <E key="player_rng_items | $damage_projectile" value="22" >
+    <E key="player_rng_items | $damage_projectile" value="26" >
     </E>
     <E key="player_rng_items | $damage_slice" value="10" >
     </E>
@@ -44,7 +44,9 @@
     </E>
     <E key="playerghost | $damage_projectile" value="2" >
     </E>
-    <E key="shotgunner_weak | $damage_projectile" value="9" >
+    <E key="shotgunner_weak | $damage_melee" value="1" >
+    </E>
+    <E key="shotgunner_weak | $damage_projectile" value="11" >
     </E>
     <E key="slimeshooter | $damage_explosion" value="1" >
     </E>
@@ -60,13 +62,13 @@
     </E>
     <E key="acidshot" value="1" >
     </E>
-    <E key="longleg" value="13" >
+    <E key="longleg" value="14" >
     </E>
-    <E key="miner_weak" value="5" >
+    <E key="miner_weak" value="7" >
     </E>
     <E key="sheep" value="2" >
     </E>
-    <E key="shotgunner_weak" value="2" >
+    <E key="shotgunner_weak" value="3" >
     </E>
     <E key="slimeshooter_weak" value="7" >
     </E>

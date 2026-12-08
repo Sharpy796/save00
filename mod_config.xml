@@ -67,7 +67,7 @@
   </Mod>
   <Mod enabled="0" name="Copis_Wand_Diversity" settings_fold_open="0" workshop_item_id="2829763064" >
   </Mod>
-  <Mod enabled="0" name="rae_skill_issue" settings_fold_open="0" workshop_item_id="2717563557" >
+  <Mod enabled="1" name="rae_skill_issue" settings_fold_open="0" workshop_item_id="2717563557" >
   </Mod>
   <Mod enabled="0" name="souls" settings_fold_open="0" workshop_item_id="3313573016" >
   </Mod>
@@ -97,7 +97,7 @@
   </Mod>
   <Mod enabled="0" name="Lightup" settings_fold_open="0" workshop_item_id="2316356772" >
   </Mod>
-  <Mod enabled="0" name="grahamsdialogue" settings_fold_open="0" workshop_item_id="3115476386" >
+  <Mod enabled="1" name="grahamsdialogue" settings_fold_open="0" workshop_item_id="3115476386" >
   </Mod>
   <Mod enabled="0" name="noita-emotes" settings_fold_open="0" workshop_item_id="2980713406" >
   </Mod>
@@ -123,7 +123,7 @@
   </Mod>
   <Mod enabled="0" name="lamas_stats" settings_fold_open="0" workshop_item_id="3273702268" >
   </Mod>
-  <Mod enabled="0" name="MusicIntensityController" settings_fold_open="0" workshop_item_id="3436708696" >
+  <Mod enabled="1" name="MusicIntensityController" settings_fold_open="0" workshop_item_id="3436708696" >
   </Mod>
   <Mod enabled="0" name="noita_engine_patcher" settings_fold_open="0" workshop_item_id="0" >
   </Mod>
@@ -155,7 +155,7 @@
   </Mod>
   <Mod enabled="0" name="enemywithperk" settings_fold_open="0" workshop_item_id="3048840527" >
   </Mod>
-  <Mod enabled="0" name="hamis_endscreen" settings_fold_open="0" workshop_item_id="3502041976" >
+  <Mod enabled="1" name="hamis_endscreen" settings_fold_open="0" workshop_item_id="3502041976" >
   </Mod>
   <Mod enabled="0" name="progress_reminder" settings_fold_open="0" workshop_item_id="2843578487" >
   </Mod>
@@ -181,7 +181,7 @@
   </Mod>
   <Mod enabled="0" name="gkbrkn_noita" settings_fold_open="0" workshop_item_id="1975079109" >
   </Mod>
-  <Mod enabled="0" name="mariocore" settings_fold_open="0" workshop_item_id="3521385452" >
+  <Mod enabled="1" name="mariocore" settings_fold_open="0" workshop_item_id="3521385452" >
   </Mod>
   <Mod enabled="0" name="evaisa.gamblecore" settings_fold_open="0" workshop_item_id="3346470742" >
   </Mod>
@@ -210,5 +210,11 @@
   <Mod enabled="0" name="advanced_inventory" settings_fold_open="0" workshop_item_id="2762972423" >
   </Mod>
   <Mod enabled="0" name="glutton-mode" settings_fold_open="0" workshop_item_id="3701024918" >
+  </Mod>
+  <Mod enabled="0" name="mnee" settings_fold_open="0" workshop_item_id="3043711058" >
+  </Mod>
+  <Mod enabled="0" name="iota_multiplayer" settings_fold_open="0" workshop_item_id="3289253957" >
+  </Mod>
+  <Mod enabled="0" name="GlimmersBirthdayed" settings_fold_open="0" workshop_item_id="0" >
   </Mod>
 </Mods>

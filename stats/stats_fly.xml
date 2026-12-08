@@ -1,16 +1,18 @@
-<Stats deaths="354" kills="25" player_kills="0" player_projectile_count="0" >
+<Stats deaths="403" kills="30" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="11" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="33" >
+    <E key="NULL | $damage_explosion" value="43" >
     </E>
     <E key="NULL | $damage_physicshit" value="20" >
     </E>
     <E key="NULL | damage from material: (Vanilla) Poison" value="1" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="2" >
+    </E>
+    <E key="NULL | damage from material: acid" value="1" >
     </E>
     <E key="acidshooter | $damage_projectile" value="2" >
     </E>
@@ -24,9 +26,9 @@
     </E>
     <E key="lukki_longleg | hit" value="3" >
     </E>
-    <E key="miniblob | $damage_melee" value="1" >
+    <E key="miniblob | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_drill" value="4" >
+    <E key="player | $damage_drill" value="6" >
     </E>
     <E key="player | $damage_electricity" value="5" >
     </E>
@@ -38,9 +40,9 @@
     </E>
     <E key="player | $damage_melee" value="20" >
     </E>
-    <E key="player | $damage_projectile" value="137" >
+    <E key="player | $damage_projectile" value="167" >
     </E>
-    <E key="player | $damage_slice" value="30" >
+    <E key="player | $damage_slice" value="34" >
     </E>
     <E key="player | chop!" value="5" >
     </E>
@@ -57,6 +59,8 @@
     <E key="scavenger_clusterbomb | $damage_explosion" value="1" >
     </E>
     <E key="scavenger_clusterbomb | $damage_projectile" value="2" >
+    </E>
+    <E key="scavenger_grenade | $damage_projectile" value="1" >
     </E>
     <E key="scavenger_leader | $damage_explosion" value="1" >
     </E>
@@ -84,13 +88,15 @@
   <kill_map>
     <E key="acidshooter" value="2" >
     </E>
+    <E key="drone_physics" value="1" >
+    </E>
     <E key="fly" value="7" >
     </E>
     <E key="frog" value="2" >
     </E>
     <E key="miniblob" value="3" >
     </E>
-    <E key="rat" value="1" >
+    <E key="rat" value="2" >
     </E>
     <E key="sheep" value="1" >
     </E>
@@ -98,7 +104,7 @@
     </E>
     <E key="wizard_twitchy" value="1" >
     </E>
-    <E key="zombie" value="5" >
+    <E key="zombie" value="8" >
     </E>
   </kill_map>
 </Stats>

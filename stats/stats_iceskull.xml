@@ -1,16 +1,16 @@
-<Stats deaths="331" kills="388" player_kills="0" player_projectile_count="0" >
+<Stats deaths="382" kills="429" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
     <E key="NULL | " value="13" >
     </E>
-    <E key="NULL | $damage_drowning" value="1" >
+    <E key="NULL | $damage_drowning" value="2" >
     </E>
-    <E key="NULL | $damage_electricity" value="4" >
+    <E key="NULL | $damage_electricity" value="5" >
     </E>
     <E key="NULL | $damage_explosion" value="29" >
     </E>
-    <E key="NULL | $damage_physicshit" value="17" >
+    <E key="NULL | $damage_physicshit" value="19" >
     </E>
     <E key="NULL | $damage_projectile" value="2" >
     </E>
@@ -24,7 +24,7 @@
     </E>
     <E key="icemage | $damage_explosion" value="5" >
     </E>
-    <E key="iceskull | $damage_explosion" value="48" >
+    <E key="iceskull | $damage_explosion" value="53" >
     </E>
     <E key="iceskull | $damage_melee" value="1" >
     </E>
@@ -32,7 +32,7 @@
     </E>
     <E key="player | " value="1" >
     </E>
-    <E key="player | $damage_drill" value="2" >
+    <E key="player | $damage_drill" value="3" >
     </E>
     <E key="player | $damage_electricity" value="2" >
     </E>
@@ -40,9 +40,9 @@
     </E>
     <E key="player | $damage_fire" value="4" >
     </E>
-    <E key="player | $damage_projectile" value="80" >
+    <E key="player | $damage_projectile" value="103" >
     </E>
-    <E key="player | $damage_slice" value="2" >
+    <E key="player | $damage_slice" value="6" >
     </E>
     <E key="player | chop!" value="1" >
     </E>
@@ -50,7 +50,7 @@
     </E>
     <E key="playerghost | $damage_projectile" value="1" >
     </E>
-    <E key="scavenger_grenade | $damage_projectile" value="14" >
+    <E key="scavenger_grenade | $damage_projectile" value="16" >
     </E>
     <E key="scavenger_leader | $damage_projectile" value="5" >
     </E>
@@ -60,17 +60,17 @@
     </E>
     <E key="scavenger_smg | $damage_melee" value="1" >
     </E>
-    <E key="scavenger_smg | $damage_projectile" value="8" >
+    <E key="scavenger_smg | $damage_projectile" value="9" >
     </E>
     <E key="shotgunner | $damage_melee" value="1" >
     </E>
-    <E key="shotgunner | $damage_projectile" value="12" >
+    <E key="shotgunner | $damage_projectile" value="15" >
     </E>
     <E key="sniper | $damage_explosion" value="4" >
     </E>
     <E key="sniper | $damage_melee" value="1" >
     </E>
-    <E key="sniper | $damage_projectile" value="17" >
+    <E key="sniper | $damage_projectile" value="20" >
     </E>
     <E key="tank | $damage_projectile" value="13" >
     </E>
@@ -84,7 +84,7 @@
     </E>
     <E key="worm | worm bite" value="3" >
     </E>
-    <E key="worm_big | worm bite" value="4" >
+    <E key="worm_big | worm bite" value="9" >
     </E>
   </death_map>
   <kill_map>
@@ -94,7 +94,7 @@
     </E>
     <E key="glue" value="23" >
     </E>
-    <E key="iceskull" value="49" >
+    <E key="iceskull" value="54" >
     </E>
     <E key="noita.fairmod_enemy_corrupted_02" value="2" >
     </E>
@@ -104,23 +104,23 @@
     </E>
     <E key="radioactive_blob_trail" value="2" >
     </E>
-    <E key="rat" value="165" >
+    <E key="rat" value="184" >
     </E>
     <E key="scavenger_glue" value="11" >
     </E>
-    <E key="scavenger_grenade" value="15" >
+    <E key="scavenger_grenade" value="17" >
     </E>
     <E key="scavenger_laser" value="1" >
     </E>
     <E key="scavenger_leader" value="1" >
     </E>
-    <E key="scavenger_smg" value="19" >
+    <E key="scavenger_smg" value="21" >
     </E>
-    <E key="shotgunner" value="18" >
+    <E key="shotgunner" value="23" >
     </E>
-    <E key="slimeshooter" value="9" >
+    <E key="slimeshooter" value="12" >
     </E>
-    <E key="sniper" value="4" >
+    <E key="sniper" value="5" >
     </E>
     <E key="swarm_fly" value="13" >
     </E>
@@ -128,9 +128,11 @@
     </E>
     <E key="wandmaster2" value="1" >
     </E>
-    <E key="worm_big" value="3" >
+    <E key="worm" value="1" >
     </E>
-    <E key="worm_tiny" value="7" >
+    <E key="worm_big" value="4" >
+    </E>
+    <E key="worm_tiny" value="9" >
     </E>
   </kill_map>
 </Stats>

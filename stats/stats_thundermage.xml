@@ -1,4 +1,4 @@
-<Stats deaths="99" kills="114" player_kills="0" player_projectile_count="0" >
+<Stats deaths="106" kills="121" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_explosion" value="10" >
     </E>
@@ -10,15 +10,17 @@
     </E>
     <E key="devourer_magic | Taikuuden syöjä's bite" value="1" >
     </E>
+    <E key="player | $damage_drill" value="1" >
+    </E>
     <E key="player | $damage_explosion" value="8" >
     </E>
     <E key="player | $damage_ice" value="2" >
     </E>
     <E key="player | $damage_melee" value="4" >
     </E>
-    <E key="player | $damage_projectile" value="59" >
+    <E key="player | $damage_projectile" value="62" >
     </E>
-    <E key="player | $damage_slice" value="2" >
+    <E key="player | $damage_slice" value="5" >
     </E>
     <E key="player_rng_items | $damage_explosion" value="1" >
     </E>
@@ -44,13 +46,13 @@
     </E>
     <E key="iceskull" value="4" >
     </E>
-    <E key="miniblob" value="13" >
+    <E key="miniblob" value="17" >
     </E>
     <E key="pollen" value="2" >
     </E>
     <E key="potion" value="1" >
     </E>
-    <E key="rat" value="36" >
+    <E key="rat" value="38" >
     </E>
     <E key="scavenger_glue" value="4" >
     </E>
@@ -66,7 +68,7 @@
     </E>
     <E key="slimeshooter_nontoxic" value="1" >
     </E>
-    <E key="sniper" value="6" >
+    <E key="sniper" value="7" >
     </E>
     <E key="thundermage" value="1" >
     </E>

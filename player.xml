@@ -2,12 +2,12 @@
   _version="1" 
   name="DEBUG_NAME:player" 
   serialize="0" 
-  tags="mortal,hittable,human,peasant,prey,player_unit,teleportable" >
+  tags="mortal,hittable,human,peasant,prey,player_unit,teleportable,graham_dialogue_added" >
   <_Transform 
-    position.x="329.067" 
-    position.y="-102.003" 
+    position.x="-4.16375" 
+    position.y="-112.003" 
     rotation="0" 
-    scale.x="1" 
+    scale.x="-1" 
     scale.y="1" >
   </_Transform>
   <AudioComponent 
@@ -306,7 +306,7 @@
     is_player="1" 
     name="player" 
     player_polymorph_count="0" 
-    stats_filename="??STA/sessions/20260716-192651_kills.xml" >
+    stats_filename="??STA/sessions/20261116-235235_kills.xml" >
   </GameStatsComponent>
   <GenomeDataComponent 
     _enabled="1" 
@@ -475,7 +475,7 @@
     limit_all_callbacks="0" 
     limit_how_many_times_per_frame="-1" 
     limit_to_every_n_frame="-1" 
-    mLastExecutionFrame="170" 
+    mLastExecutionFrame="490" 
     mModAppendsDone="1" 
     mTimesExecutedThisFrame="1" 
     remove_after_executed="0" 
@@ -501,6 +501,132 @@
     script_pressure_plate_change="" 
     script_shot="" 
     script_source_file="data/scripts/magic/player_biome_check.lua" 
+    script_teleported="" 
+    script_throw_item="" 
+    script_wand_fired="" 
+    vm_type="SHARED_BY_MANY_COMPONENTS" >
+  </LuaComponent>
+  <LuaComponent 
+    _enabled="1" 
+    call_init_function="0" 
+    enable_coroutines="0" 
+    execute_every_n_frame="-1" 
+    execute_on_added="0" 
+    execute_on_removed="0" 
+    execute_times="0" 
+    limit_all_callbacks="0" 
+    limit_how_many_times_per_frame="-1" 
+    limit_to_every_n_frame="-1" 
+    mLastExecutionFrame="-1" 
+    mModAppendsDone="0" 
+    mTimesExecutedThisFrame="0" 
+    remove_after_executed="0" 
+    script_audio_event_dead="" 
+    script_biome_entered="" 
+    script_collision_trigger_hit="" 
+    script_collision_trigger_timer_finished="" 
+    script_damage_about_to_be_received="" 
+    script_damage_received="mods/grahamsdialogue/files/player_damaged.lua" 
+    script_death="" 
+    script_electricity_receiver_electrified="" 
+    script_electricity_receiver_switched="" 
+    script_enabled_changed="" 
+    script_inhaled_material="" 
+    script_interacting="" 
+    script_item_picked_up="" 
+    script_kick="" 
+    script_material_area_checker_failed="" 
+    script_material_area_checker_success="" 
+    script_physics_body_modified="" 
+    script_polymorphing_to="" 
+    script_portal_teleport_used="" 
+    script_pressure_plate_change="" 
+    script_shot="" 
+    script_source_file="" 
+    script_teleported="" 
+    script_throw_item="" 
+    script_wand_fired="" 
+    vm_type="SHARED_BY_MANY_COMPONENTS" >
+  </LuaComponent>
+  <LuaComponent 
+    _enabled="1" 
+    call_init_function="0" 
+    enable_coroutines="0" 
+    execute_every_n_frame="-1" 
+    execute_on_added="0" 
+    execute_on_removed="0" 
+    execute_times="0" 
+    limit_all_callbacks="0" 
+    limit_how_many_times_per_frame="-1" 
+    limit_to_every_n_frame="-1" 
+    mLastExecutionFrame="-1" 
+    mModAppendsDone="0" 
+    mTimesExecutedThisFrame="0" 
+    remove_after_executed="1" 
+    script_audio_event_dead="" 
+    script_biome_entered="" 
+    script_collision_trigger_hit="" 
+    script_collision_trigger_timer_finished="" 
+    script_damage_about_to_be_received="" 
+    script_damage_received="" 
+    script_death="mods/grahamsdialogue/files/player_death.lua" 
+    script_electricity_receiver_electrified="" 
+    script_electricity_receiver_switched="" 
+    script_enabled_changed="" 
+    script_inhaled_material="" 
+    script_interacting="" 
+    script_item_picked_up="" 
+    script_kick="" 
+    script_material_area_checker_failed="" 
+    script_material_area_checker_success="" 
+    script_physics_body_modified="" 
+    script_polymorphing_to="" 
+    script_portal_teleport_used="" 
+    script_pressure_plate_change="" 
+    script_shot="" 
+    script_source_file="" 
+    script_teleported="" 
+    script_throw_item="" 
+    script_wand_fired="" 
+    vm_type="SHARED_BY_MANY_COMPONENTS" >
+  </LuaComponent>
+  <LuaComponent 
+    _enabled="1" 
+    call_init_function="0" 
+    enable_coroutines="0" 
+    execute_every_n_frame="1" 
+    execute_on_added="0" 
+    execute_on_removed="0" 
+    execute_times="0" 
+    limit_all_callbacks="0" 
+    limit_how_many_times_per_frame="-1" 
+    limit_to_every_n_frame="-1" 
+    mLastExecutionFrame="-1" 
+    mModAppendsDone="0" 
+    mTimesExecutedThisFrame="0" 
+    remove_after_executed="0" 
+    script_audio_event_dead="" 
+    script_biome_entered="" 
+    script_collision_trigger_hit="" 
+    script_collision_trigger_timer_finished="" 
+    script_damage_about_to_be_received="" 
+    script_damage_received="mods/mariocore/files/play_respawn.lua" 
+    script_death="" 
+    script_electricity_receiver_electrified="" 
+    script_electricity_receiver_switched="" 
+    script_enabled_changed="" 
+    script_inhaled_material="" 
+    script_interacting="" 
+    script_item_picked_up="" 
+    script_kick="" 
+    script_material_area_checker_failed="" 
+    script_material_area_checker_success="" 
+    script_physics_body_modified="" 
+    script_polymorphing_to="" 
+    script_portal_teleport_used="" 
+    script_pressure_plate_change="" 
+    script_shot="" 
+    script_source_file="" 
     script_teleported="" 
     script_throw_item="" 
     script_wand_fired="" 
@@ -548,6 +674,15 @@
     suck_static_materials="0" 
     suck_tag="" >
   </MaterialSuckerComponent>
+  <MusicEnergyAffectorComponent 
+    _enabled="1" 
+    energy_lerp_up_speed_multiplier="0" 
+    energy_target="0.2" 
+    fade_range="0" 
+    fog_of_war_threshold="255" 
+    is_enemy="0" 
+    trigger_danger_music="1" >
+  </MusicEnergyAffectorComponent>
   <ParticleEmitterComponent 
     _enabled="0" 
     _tags="jetpack" 
@@ -613,7 +748,7 @@
     x_vel_max="7" 
     x_vel_min="-7" 
     y_pos_offset_max="0" 
-    y_pos_offset_min="8.14481e-026" 
+    y_pos_offset_min="8.51439e+009" 
     y_vel_max="180" 
     y_vel_min="80" >
   </ParticleEmitterComponent>
@@ -949,8 +1084,8 @@
     next_rect_animation="" 
     offset_animator_offset.x="0" 
     offset_animator_offset.y="0" 
-    offset_x="-53.4294" 
-    offset_y="7.58946" 
+    offset_x="52.7737" 
+    offset_y="48.6935" 
     rect_animation="" 
     smooth_filtering="0" 
     special_scale_x="1" 
@@ -1191,8 +1326,8 @@
     stain_shaken_drop_chance_multiplier="1" >
     <mData 
       reference_frame_h="19" 
-      reference_frame_materials="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
-      reference_frame_stains="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
+      reference_frame_materials="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADIAADIAAAAAADIAADIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
+      reference_frame_stains="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAEAEDMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHAHAHBOAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACACACEIAAAAAAAAALALALCDAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABKAFAFAFEHAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACKAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACACACDNAJAJAJDJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABABABBJABABABEJAAAAAAAAAKAKAKECAGAGAGBJAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
       reference_frame_w="12" >
     </mData>
   </SpriteStainsComponent>
@@ -1204,7 +1339,7 @@
         0
       </primitive>
       <primitive>
-        0
+        0.25
       </primitive>
       <primitive>
         0
@@ -1460,7 +1595,7 @@
         0
       </primitive>
       <primitive>
-        0
+        0.25
       </primitive>
       <primitive>
         0
@@ -1888,7 +2023,7 @@
     limit_to_max_velocity="1" 
     liquid_death_threshold="0" 
     liquid_drag="1" 
-    mVelocity.x="0.00445557" 
+    mVelocity.x="-4.76837e-007" 
     mVelocity.y="0" 
     mass="0.05" 
     terminal_velocity="1000" 
@@ -1907,11 +2042,11 @@
     serialize="1" 
     tags="player_arm_r" >
     <_Transform 
-      position.x="326.067" 
-      position.y="-109.003" 
-      rotation="0.0339697" 
+      position.x="-1.16375" 
+      position.y="-119.003" 
+      rotation="-2.65857" 
       scale.x="1" 
-      scale.y="1" >
+      scale.y="-1" >
     </_Transform>
     <HotspotComponent 
       _enabled="1" 
@@ -1954,7 +2089,7 @@
       offset_animator_offset.y="0" 
       offset_x="0" 
       offset_y="0" 
-      rect_animation="down" 
+      rect_animation="default" 
       smooth_filtering="0" 
       special_scale_x="1" 
       special_scale_y="1" 
@@ -1974,10 +2109,10 @@
     serialize="1" 
     tags="" >
     <_Transform 
-      position.x="328.067" 
-      position.y="-110.003" 
+      position.x="-3.16375" 
+      position.y="-120.003" 
       rotation="0" 
-      scale.x="1" 
+      scale.x="-1" 
       scale.y="1" >
     </_Transform>
     <InheritTransformComponent 
@@ -2007,17 +2142,17 @@
       cloth_color_edge="ff9a6f9b" 
       cloth_sprite_z_index="0.7" 
       collide_with_cells="1" 
-      colors="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
+      colors="AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAADAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADFAAAAAABBAAAAAAAGAAAAAAACAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFAAAAAAADAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABAAAAAAACAAAAAAACAAAAAAACAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEAAAAAAAGAAAAAAAHAAAAAAAGAAAAAAAEAAAAAAACAAAAAAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAMAAAAAAAOAAAAAAAPAAAAAAAOAAAAAAAJAAAAAAAFAAAAAAACAAAAAAAAAAAAAAAAAAAAAADFAAAAAACAAAAAAABKAAAAAABKAAAAAABFAAAAAAAOAAAAAAAIAAAAAAADAAAAAAABAAAAAAAAAAAAAADFAAAAAACLAAAAAACFAAAAAACCAAAAAACAAAAAAABLAAAAAAAMAAAAAAAEAAAAAAABAAAAAAAAAAAAAADFAAAAAACCAAAAAACJAAAAAACNAAAAAACNAAAAAACBAAAAAAAMAAAAAAAEAAAAAAABAAAAAAAAAAAAAADFAAAAAAAAAAAAAADFAAAAAADFAAAAAADFAAAAAADFAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA" 
       constrain_stretching="1" 
       follow_entity_transform="1" 
       gets_entity_velocity_coeff="0" 
       liquid_damping="0.7" 
       m_is_culled_previous="0" 
-      m_position_previous.x="328.067" 
-      m_position_previous.y="-110.003" 
+      m_position_previous.x="-3.16375" 
+      m_position_previous.y="-120.003" 
       mass_max="0.2" 
       mass_min="0.1" 
-      materials=",,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,," 
+      materials=",,,,,,,,,,,,,,water,,,,,,water,water,,water,,water,,,,,,,,,,,,,,,,,,,,,,,,,,,water,,water,,,,water,,,,,,,,,,,,,,,,,,,,,,,water,,,,,,,,,,,,,,,,,,,,,,,,,,,,,water,,,,,,,water,,,water,,,,water,water,,,,,water,water,,,water,water,,,,,water,,water,water,water,water,,,,,,,,,,,,,,," 
       num_links="300" 
       num_points="150" 
       pixelate_sprite_transforms="1" 
@@ -2039,10 +2174,10 @@
     serialize="1" 
     tags="no_heal_in_meat_biome" >
     <_Transform 
-      position.x="329.067" 
-      position.y="-102.003" 
+      position.x="-4.16375" 
+      position.y="-112.003" 
       rotation="0" 
-      scale.x="1" 
+      scale.x="-1" 
       scale.y="1" >
     </_Transform>
     <BiomeTrackerComponent 
@@ -2110,7 +2245,7 @@
       limit_all_callbacks="0" 
       limit_how_many_times_per_frame="-1" 
       limit_to_every_n_frame="-1" 
-      mLastExecutionFrame="11" 
+      mLastExecutionFrame="398" 
       mModAppendsDone="0" 
       mTimesExecutedThisFrame="1" 
       remove_after_executed="0" 
@@ -2229,11 +2364,11 @@
       serialize="1" 
       tags="teleportable_NOT,item,wand" >
       <_Transform 
-        position.x="330.531" 
-        position.y="-107.368" 
-        rotation="0.0485281" 
+        position.x="-5.67059" 
+        position.y="-119.475" 
+        rotation="-2.45156" 
         scale.x="1" 
-        scale.y="1" >
+        scale.y="-1" >
       </_Transform>
       <AbilityComponent 
         _enabled="0" 
@@ -2243,7 +2378,7 @@
         charge_wait_frames="10" 
         click_to_use="1" 
         cooldown_frames="0" 
-        current_slot_durability="180" 
+        current_slot_durability="160" 
         drop_as_item_on_death="1" 
         entity_count="1" 
         entity_file="" 
@@ -2260,9 +2395,9 @@
         mNextFrameUsable="0" 
         mReloadFramesLeft="0" 
         mReloadNextFrameUsable="0" 
-        mana="129" 
-        mana_charge_speed="37" 
-        mana_max="129" 
+        mana="100" 
+        mana_charge_speed="39" 
+        mana_max="100" 
         max_amount_in_inventory="1" 
         max_charged_actions="0" 
         never_reload="0" 
@@ -2283,8 +2418,8 @@
         use_gun_script="1" >
         <gun_config 
           actions_per_round="1" 
-          deck_capacity="2" 
-          reload_time="27" 
+          deck_capacity="3" 
+          reload_time="21" 
           shuffle_deck_when_empty="0" >
         </gun_config>
         <gunaction_config 
@@ -2325,7 +2460,7 @@
           explosion_damage_to_materials="0" 
           explosion_radius="0" 
           extra_entities="" 
-          fire_rate_wait="15" 
+          fire_rate_wait="11" 
           friendly_fire="0" 
           game_effect_entities="" 
           gore_particles="0" 
@@ -2441,8 +2576,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="1" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="330.595" 
-        spawn_pos.y="-107.642" 
+        spawn_pos.x="-5.67068" 
+        spawn_pos.y="-119.475" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -2626,7 +2761,7 @@
         tags="card_action" >
         <_Transform 
           position.x="227" 
-          position.y="-85" 
+          position.y="-80.9028" 
           rotation="0" 
           scale.x="1" 
           scale.y="1" >
@@ -2687,240 +2822,7 @@
           remove_on_death="0" 
           remove_on_death_if_empty="0" 
           spawn_pos.x="227" 
-          spawn_pos.y="-85" 
-          stats_count_as_item_pick_up="1" 
-          ui_description="" 
-          ui_display_description_on_pick_up_hint="0" 
-          ui_sprite="" 
-          uses_remaining="-1" >
-        </ItemComponent>
-        <SimplePhysicsComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          can_go_up="1" >
-        </SimplePhysicsComponent>
-        <SpriteComponent 
-          _enabled="0" 
-          _tags="enabled_in_world,item_identified" 
-          additive="0" 
-          alpha="1" 
-          emissive="0" 
-          fog_of_war_hole="0" 
-          has_special_scale="0" 
-          image_file="data/ui_gfx/gun_actions/light_bullet.png" 
-          is_text_sprite="0" 
-          kill_entity_after_finished="0" 
-          never_ragdollify_on_death="0" 
-          next_rect_animation="" 
-          offset_animator_offset.x="0" 
-          offset_animator_offset.y="0" 
-          offset_x="8" 
-          offset_y="17" 
-          rect_animation="" 
-          smooth_filtering="0" 
-          special_scale_x="1" 
-          special_scale_y="1" 
-          text="" 
-          transform_offset.x="0" 
-          transform_offset.y="0" 
-          ui_is_parent="0" 
-          update_transform="1" 
-          update_transform_rotation="1" 
-          visible="1" 
-          z_index="0.575" >
-        </SpriteComponent>
-        <SpriteComponent 
-          _enabled="0" 
-          _tags="enabled_in_world,item_unidentified" 
-          additive="0" 
-          alpha="1" 
-          emissive="0" 
-          fog_of_war_hole="0" 
-          has_special_scale="0" 
-          image_file="data/ui_gfx/gun_actions/unidentified.png" 
-          is_text_sprite="0" 
-          kill_entity_after_finished="0" 
-          never_ragdollify_on_death="0" 
-          next_rect_animation="" 
-          offset_animator_offset.x="0" 
-          offset_animator_offset.y="0" 
-          offset_x="8" 
-          offset_y="17" 
-          rect_animation="" 
-          smooth_filtering="0" 
-          special_scale_x="1" 
-          special_scale_y="1" 
-          text="" 
-          transform_offset.x="0" 
-          transform_offset.y="0" 
-          ui_is_parent="0" 
-          update_transform="1" 
-          update_transform_rotation="1" 
-          visible="1" 
-          z_index="0.575" >
-        </SpriteComponent>
-        <SpriteComponent 
-          _enabled="0" 
-          _tags="enabled_in_world,item_bg" 
-          additive="0" 
-          alpha="1" 
-          emissive="0" 
-          fog_of_war_hole="0" 
-          has_special_scale="0" 
-          image_file="data/ui_gfx/inventory/item_bg_projectile.png" 
-          is_text_sprite="0" 
-          kill_entity_after_finished="0" 
-          never_ragdollify_on_death="0" 
-          next_rect_animation="" 
-          offset_animator_offset.x="0" 
-          offset_animator_offset.y="0" 
-          offset_x="10" 
-          offset_y="19" 
-          rect_animation="" 
-          smooth_filtering="0" 
-          special_scale_x="1" 
-          special_scale_y="1" 
-          text="" 
-          transform_offset.x="0" 
-          transform_offset.y="0" 
-          ui_is_parent="0" 
-          update_transform="1" 
-          update_transform_rotation="1" 
-          visible="1" 
-          z_index="0.575" >
-        </SpriteComponent>
-        <SpriteOffsetAnimatorComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          sprite_id="0" 
-          x_amount="0" 
-          x_phase="16" 
-          x_phase_offset="0" 
-          x_speed="0" 
-          y_amount="1" 
-          y_speed="2.5" >
-        </SpriteOffsetAnimatorComponent>
-        <SpriteOffsetAnimatorComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          sprite_id="1" 
-          x_amount="0" 
-          x_phase="16" 
-          x_phase_offset="0" 
-          x_speed="0" 
-          y_amount="1" 
-          y_speed="2.5" >
-        </SpriteOffsetAnimatorComponent>
-        <SpriteOffsetAnimatorComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          sprite_id="2" 
-          x_amount="0" 
-          x_phase="16" 
-          x_phase_offset="0" 
-          x_speed="0" 
-          y_amount="1" 
-          y_speed="2.5" >
-        </SpriteOffsetAnimatorComponent>
-        <SpriteOffsetAnimatorComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          sprite_id="3" 
-          x_amount="0" 
-          x_phase="16" 
-          x_phase_offset="0" 
-          x_speed="0" 
-          y_amount="1" 
-          y_speed="2.5" >
-        </SpriteOffsetAnimatorComponent>
-        <VelocityComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          affect_physics_bodies="0" 
-          air_friction="0.55" 
-          apply_terminal_velocity="1" 
-          displace_liquid="1" 
-          gravity_x="0" 
-          gravity_y="400" 
-          limit_to_max_velocity="1" 
-          liquid_death_threshold="0" 
-          liquid_drag="1" 
-          mVelocity.x="0" 
-          mVelocity.y="0" 
-          mass="0.05" 
-          terminal_velocity="1000" 
-          updates_velocity="1" >
-        </VelocityComponent>
-      </Entity>
-      <Entity 
-        _version="1" 
-        name="" 
-        serialize="1" 
-        tags="card_action" >
-        <_Transform 
-          position.x="227" 
-          position.y="-85" 
-          rotation="0" 
-          scale.x="1" 
-          scale.y="1" >
-        </_Transform>
-        <HitboxComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          aabb_max_x="4" 
-          aabb_max_y="3" 
-          aabb_min_x="-4" 
-          aabb_min_y="-3" 
-          damage_multiplier="1" 
-          is_enemy="1" 
-          is_item="0" 
-          is_player="0" 
-          offset.x="0" 
-          offset.y="0" >
-        </HitboxComponent>
-        <ItemActionComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          action_id="LIGHT_BULLET" >
-        </ItemActionComponent>
-        <ItemComponent 
-          _enabled="0" 
-          _tags="enabled_in_world" 
-          always_use_item_name_in_ui="0" 
-          auto_pickup="0" 
-          camera_max_distance="50" 
-          camera_smooth_speed_multiplier="1" 
-          collect_nondefault_actions="0" 
-          custom_pickup_string="" 
-          drinkable="1" 
-          enable_orb_hacks="0" 
-          has_been_picked_by_player="0" 
-          inventory_slot.x="1" 
-          inventory_slot.y="0" 
-          is_all_spells_book="0" 
-          is_consumable="0" 
-          is_equipable_forced="0" 
-          is_frozen="0" 
-          is_hittable_always="0" 
-          is_identified="0" 
-          is_pickable="1" 
-          is_stackable="0" 
-          item_name="" 
-          item_pickup_radius="14.1" 
-          mFramePickedUp="0" 
-          max_child_items="0" 
-          next_frame_pickable="25" 
-          npc_next_frame_pickable="0" 
-          permanently_attached="0" 
-          play_hover_animation="0" 
-          play_pick_sound="1" 
-          play_spinning_animation="0" 
-          preferred_inventory="FULL" 
-          remove_default_child_actions_on_death="0" 
-          remove_on_death="0" 
-          remove_on_death_if_empty="0" 
-          spawn_pos.x="227" 
-          spawn_pos.y="-85" 
+          spawn_pos.y="-80.9028" 
           stats_count_as_item_pick_up="1" 
           ui_description="" 
           ui_display_description_on_pick_up_hint="0" 
@@ -3092,8 +2994,8 @@
       serialize="1" 
       tags="teleportable_NOT,item,wand" >
       <_Transform 
-        position.x="329.067" 
-        position.y="-102.003" 
+        position.x="-4.16375" 
+        position.y="-112.003" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -3123,9 +3025,9 @@
         mNextFrameUsable="0" 
         mReloadFramesLeft="0" 
         mReloadNextFrameUsable="0" 
-        mana="102" 
-        mana_charge_speed="5" 
-        mana_max="102" 
+        mana="85" 
+        mana_charge_speed="14" 
+        mana_max="85" 
         max_amount_in_inventory="1" 
         max_charged_actions="0" 
         never_reload="0" 
@@ -3147,7 +3049,7 @@
         <gun_config 
           actions_per_round="1" 
           deck_capacity="1" 
-          reload_time="9" 
+          reload_time="5" 
           shuffle_deck_when_empty="1" >
         </gun_config>
         <gunaction_config 
@@ -3188,7 +3090,7 @@
           explosion_damage_to_materials="0" 
           explosion_radius="0" 
           extra_entities="" 
-          fire_rate_wait="3" 
+          fire_rate_wait="8" 
           friendly_fire="0" 
           game_effect_entities="" 
           gore_particles="0" 
@@ -3304,8 +3206,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="1" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="329.062" 
-        spawn_pos.y="-102.003" 
+        spawn_pos.x="-4.16375" 
+        spawn_pos.y="-112.003" 
         stats_count_as_item_pick_up="1" 
         ui_description="" 
         ui_display_description_on_pick_up_hint="0" 
@@ -3869,12 +3771,12 @@
     </Entity>
     <Entity 
       _version="1" 
-      name="" 
+      name="DEBUG_NAME:player" 
       serialize="1" 
-      tags="teleportable_NOT,hittable,item_physics,item_pickup,potion" >
+      tags="hittable,teleportable_NOT,item_physics,item_pickup,potion" >
       <_Transform 
-        position.x="329.067" 
-        position.y="-102.003" 
+        position.x="-4.16375" 
+        position.y="-112.003" 
         rotation="0" 
         scale.x="1" 
         scale.y="1" >
@@ -4218,8 +4120,8 @@
         remove_default_child_actions_on_death="0" 
         remove_on_death="0" 
         remove_on_death_if_empty="0" 
-        spawn_pos.x="329.062" 
-        spawn_pos.y="-102.003" 
+        spawn_pos.x="-4.16375" 
+        spawn_pos.y="-112.003" 
         stats_count_as_item_pick_up="1" 
         ui_description="$item_description_potion" 
         ui_display_description_on_pick_up_hint="0" 
@@ -4335,7 +4237,7 @@
         <count_per_material_type>
           <Material 
             count="1000" 
-            material="water" >
+            material="water_salt" >
           </Material>
         </count_per_material_type>
       </MaterialInventoryComponent>
@@ -4815,5 +4717,67 @@
       scale.x="1" 
       scale.y="1" >
     </_Transform>
+  </Entity>
+  <Entity 
+    _version="1" 
+    name="" 
+    serialize="1" 
+    tags="" >
+    <_Transform 
+      position.x="-4.16375" 
+      position.y="-112.003" 
+      rotation="0" 
+      scale.x="-1" 
+      scale.y="1" >
+    </_Transform>
+    <GameEffectComponent 
+      _enabled="1" 
+      caused_by_ingestion_status_effect="0" 
+      caused_by_stains="1" 
+      causing_status_effect="WET" 
+      custom_effect_id="" 
+      disable_movement="0" 
+      effect="WET" 
+      exclusivity_group="0" 
+      frames="277" 
+      mCaster="0" 
+      mCasterHerdId="0" 
+      mCharmDisabledCameraBound="0" 
+      mCharmEnabledTeleporting="0" 
+      mCooldown="0" 
+      mCounter="0" 
+      mInvisible="0" 
+      mIsExtension="0" 
+      mIsSpent="0" 
+      mSerializedData="" 
+      no_heal_max_hp_cap="3.40282e+038" 
+      polymorph_target="" 
+      ragdoll_effect="NONE" 
+      ragdoll_effect_custom_entity_file="" 
+      ragdoll_fx_custom_entity_apply_only_to_largest_body="0" 
+      ragdoll_material="air" 
+      report_block_msg="1" 
+      teleportation_delay_min_frames="30" 
+      teleportation_probability="600" 
+      teleportation_radius_max="1024" 
+      teleportation_radius_min="128" 
+      teleportations_num="0" >
+    </GameEffectComponent>
+    <InheritTransformComponent 
+      _enabled="1" 
+      always_use_immediate_parent_rotation="0" 
+      only_position="0" 
+      parent_hotspot_tag="" 
+      parent_sprite_id="-1" 
+      rotate_based_on_x_scale="0" 
+      use_root_parent="0" >
+      <Transform 
+        position.x="0" 
+        position.y="0" 
+        rotation="0" 
+        scale.x="1" 
+        scale.y="1" >
+      </Transform>
+    </InheritTransformComponent>
   </Entity>
 </Entity>
