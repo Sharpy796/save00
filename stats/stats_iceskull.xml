@@ -1,4 +1,4 @@
-<Stats deaths="504" kills="476" player_kills="0" player_projectile_count="0" >
+<Stats deaths="514" kills="498" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -48,7 +48,7 @@
     </E>
     <E key="player | $damage_drill" value="2" >
     </E>
-    <E key="player | $damage_electricity" value="4" >
+    <E key="player | $damage_electricity" value="7" >
     </E>
     <E key="player | $damage_explosion" value="10" >
     </E>
@@ -56,7 +56,7 @@
     </E>
     <E key="player | $damage_melee" value="10" >
     </E>
-    <E key="player | $damage_projectile" value="118" >
+    <E key="player | $damage_projectile" value="124" >
     </E>
     <E key="player | $damage_rock_curse" value="31" >
     </E>
@@ -92,7 +92,7 @@
     </E>
     <E key="tank | $damage_explosion" value="1" >
     </E>
-    <E key="tank | $damage_projectile" value="11" >
+    <E key="tank | $damage_projectile" value="12" >
     </E>
     <E key="tank_rocket | $damage_explosion" value="3" >
     </E>
@@ -150,7 +150,7 @@
     </E>
     <E key="radioactive_blob_trail" value="1" >
     </E>
-    <E key="rat" value="156" >
+    <E key="rat" value="176" >
     </E>
     <E key="scavenger_glue" value="6" >
     </E>
@@ -162,7 +162,7 @@
     </E>
     <E key="scavenger_smg" value="20" >
     </E>
-    <E key="shotgunner" value="20" >
+    <E key="shotgunner" value="22" >
     </E>
     <E key="skycrystal_physics" value="4" >
     </E>

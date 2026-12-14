@@ -1,0 +1,56 @@
+<Stats deaths="0" kills="94" player_kills="0" player_projectile_count="0" >
+  <death_map>
+  </death_map>
+  <kill_map>
+    <E key="bat" value="8" >
+    </E>
+    <E key="egg_hollow" value="1" >
+    </E>
+    <E key="firebug" value="4" >
+    </E>
+    <E key="firebugnest" value="1" >
+    </E>
+    <E key="giant" value="2" >
+    </E>
+    <E key="glitter_bomb" value="1" >
+    </E>
+    <E key="goblin_bomb" value="1" >
+    </E>
+    <E key="hardmod_fungal_giantshooter" value="1" >
+    </E>
+    <E key="hardmod_fungal_longleg" value="1" >
+    </E>
+    <E key="hardmod_fungal_miner" value="4" >
+    </E>
+    <E key="hardmod_fungal_shotgunner" value="3" >
+    </E>
+    <E key="hardmod_fungal_slimeshooter" value="5" >
+    </E>
+    <E key="hardmod_fungal_zombie" value="8" >
+    </E>
+    <E key="iceskull" value="6" >
+    </E>
+    <E key="pollen" value="2" >
+    </E>
+    <E key="rat" value="9" >
+    </E>
+    <E key="scavenger_glue" value="2" >
+    </E>
+    <E key="scavenger_grenade" value="6" >
+    </E>
+    <E key="scavenger_smg" value="5" >
+    </E>
+    <E key="shotgunner" value="7" >
+    </E>
+    <E key="slimeshooter" value="4" >
+    </E>
+    <E key="sniper" value="5" >
+    </E>
+    <E key="tank" value="1" >
+    </E>
+    <E key="thundermage" value="4" >
+    </E>
+    <E key="wizard_swapper" value="3" >
+    </E>
+  </kill_map>
+</Stats>

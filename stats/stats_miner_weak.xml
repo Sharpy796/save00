@@ -1,4 +1,4 @@
-<Stats deaths="684" kills="359" player_kills="0" player_projectile_count="0" >
+<Stats deaths="715" kills="380" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -8,9 +8,9 @@
     </E>
     <E key="NULL | $damage_electricity" value="3" >
     </E>
-    <E key="NULL | $damage_explosion" value="57" >
+    <E key="NULL | $damage_explosion" value="59" >
     </E>
-    <E key="NULL | $damage_fire" value="75" >
+    <E key="NULL | $damage_fire" value="81" >
     </E>
     <E key="NULL | $damage_melee" value="1" >
     </E>
@@ -20,7 +20,7 @@
     </E>
     <E key="NULL | $damage_projectile" value="9" >
     </E>
-    <E key="NULL | $damage_radioactive" value="47" >
+    <E key="NULL | $damage_radioactive" value="50" >
     </E>
     <E key="NULL | $damage_slice" value="2" >
     </E>
@@ -34,7 +34,7 @@
     </E>
     <E key="NULL | damage from material: Hydroxide" value="1" >
     </E>
-    <E key="NULL | damage from material: acid" value="4" >
+    <E key="NULL | damage from material: acid" value="5" >
     </E>
     <E key="NULL | damage from material: lava" value="2" >
     </E>
@@ -42,7 +42,7 @@
     </E>
     <E key="NULL | damage from material: toxic gas" value="1" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="6" >
+    <E key="NULL | damage from material: toxic rock" value="7" >
     </E>
     <E key="acidshooter | $damage_melee" value="1" >
     </E>
@@ -50,7 +50,7 @@
     </E>
     <E key="eye_bat | $damage_melee" value="2" >
     </E>
-    <E key="firemage_weak | $damage_explosion" value="1" >
+    <E key="firemage_weak | $damage_explosion" value="2" >
     </E>
     <E key="firemage_weak | $damage_fire" value="2" >
     </E>
@@ -80,13 +80,17 @@
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="230" >
+    <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_slice" value="30" >
+    <E key="player | $damage_projectile" value="233" >
+    </E>
+    <E key="player | $damage_slice" value="42" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="4" >
     </E>
     <E key="player_rng_items | $damage_projectile" value="20" >
+    </E>
+    <E key="shaman | $damage_projectile" value="1" >
     </E>
     <E key="shotgunner_weak | $damage_projectile" value="1" >
     </E>
@@ -128,7 +132,7 @@
     </E>
     <E key="larva_crawler" value="4" >
     </E>
-    <E key="longleg" value="29" >
+    <E key="longleg" value="31" >
     </E>
     <E key="mexxi_triangle" value="1" >
     </E>
@@ -142,7 +146,7 @@
     </E>
     <E key="poring" value="5" >
     </E>
-    <E key="shaman" value="1" >
+    <E key="shaman" value="2" >
     </E>
     <E key="sheep" value="1" >
     </E>
@@ -152,7 +156,7 @@
     </E>
     <E key="slimeshooter" value="3" >
     </E>
-    <E key="slimeshooter_weak" value="12" >
+    <E key="slimeshooter_weak" value="13" >
     </E>
     <E key="toxicmage" value="2" >
     </E>
@@ -164,11 +168,11 @@
     </E>
     <E key="wizard_tiny" value="1" >
     </E>
-    <E key="zombie" value="14" >
+    <E key="zombie" value="15" >
     </E>
     <E key="zombie_water" value="33" >
     </E>
-    <E key="zombie_weak" value="137" >
+    <E key="zombie_weak" value="153" >
     </E>
   </kill_map>
 </Stats>

@@ -1,4 +1,4 @@
-<Stats deaths="275" kills="71" player_kills="0" player_projectile_count="0" >
+<Stats deaths="278" kills="77" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -21,6 +21,8 @@
     <E key="NULL | damage from material: acid" value="2" >
     </E>
     <E key="NULL | damage from material: lava" value="51" >
+    </E>
+    <E key="NULL | damage from material: snow" value="1" >
     </E>
     <E key="assassin | $damage_melee" value="1" >
     </E>
@@ -70,6 +72,8 @@
     </E>
     <E key="player_rng_items | $damage_projectile" value="1" >
     </E>
+    <E key="roboguard | $damage_projectile" value="1" >
+    </E>
     <E key="scavenger_electrocuter2 | $damage_melee" value="1" >
     </E>
     <E key="scavenger_grenade | $damage_projectile" value="2" >
@@ -94,6 +98,8 @@
     </E>
     <E key="thundermage | $damage_explosion" value="1" >
     </E>
+    <E key="thunderskull | $damage_melee" value="1" >
+    </E>
     <E key="wizard_corrupt_hearty | $damage_projectile" value="1" >
     </E>
     <E key="wizard_corrupt_weaken | $damage_projectile" value="3" >
@@ -108,11 +114,13 @@
     </E>
     <E key="blindgazer" value="1" >
     </E>
+    <E key="blob" value="1" >
+    </E>
     <E key="cryogen" value="1" >
     </E>
     <E key="gazer" value="1" >
     </E>
-    <E key="miniblob" value="3" >
+    <E key="miniblob" value="6" >
     </E>
     <E key="physics_ragdoll_ai_flopper" value="1" >
     </E>
@@ -130,7 +138,9 @@
     </E>
     <E key="tank" value="1" >
     </E>
-    <E key="tentacler_small" value="1" >
+    <E key="tentacler_small" value="2" >
+    </E>
+    <E key="thunderskull" value="1" >
     </E>
     <E key="wizard_corrupt_wands" value="1" >
     </E>

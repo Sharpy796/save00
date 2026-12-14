@@ -1,10 +1,10 @@
-<Stats deaths="2765" kills="65" player_kills="0" player_projectile_count="0" >
+<Stats deaths="2789" kills="67" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="116" >
+    <E key="NULL | $damage_drowning" value="119" >
     </E>
-    <E key="NULL | $damage_electricity" value="133" >
+    <E key="NULL | $damage_electricity" value="146" >
     </E>
-    <E key="NULL | $damage_explosion" value="452" >
+    <E key="NULL | $damage_explosion" value="453" >
     </E>
     <E key="NULL | $damage_fire" value="5" >
     </E>
@@ -142,7 +142,7 @@
     </E>
     <E key="player | $damage_rock_curse" value="130" >
     </E>
-    <E key="player | $damage_slice" value="47" >
+    <E key="player | $damage_slice" value="48" >
     </E>
     <E key="player | bzzt!" value="4" >
     </E>
@@ -158,7 +158,7 @@
     </E>
     <E key="player_rng_items | $damage_slice" value="1" >
     </E>
-    <E key="roboguard | $damage_explosion" value="1" >
+    <E key="roboguard | $damage_explosion" value="2" >
     </E>
     <E key="roboguard | $damage_melee" value="1" >
     </E>
@@ -206,6 +206,10 @@
     </E>
     <E key="tank_flame_apotheosis | $damage_explosion" value="5" >
     </E>
+    <E key="tank_rocket | $damage_explosion" value="1" >
+    </E>
+    <E key="tank_rocket | $damage_projectile" value="1" >
+    </E>
     <E key="tentacle_portal_npc | $damage_melee" value="5" >
     </E>
     <E key="tentacler_big | $damage_melee" value="9" >
@@ -222,9 +226,9 @@
     </E>
     <E key="thundermage_big | $damage_explosion" value="7" >
     </E>
-    <E key="thunderskull | $damage_explosion" value="1" >
+    <E key="thunderskull | $damage_explosion" value="2" >
     </E>
-    <E key="thunderskull | $damage_melee" value="2" >
+    <E key="thunderskull | $damage_melee" value="4" >
     </E>
     <E key="triangle_gem | $damage_projectile" value="1" >
     </E>
@@ -270,7 +274,7 @@
     </E>
     <E key="poisonmushroom" value="1" >
     </E>
-    <E key="rat" value="14" >
+    <E key="rat" value="15" >
     </E>
     <E key="scorpion" value="1" >
     </E>
@@ -279,6 +283,8 @@
     <E key="smoke_bot" value="1" >
     </E>
     <E key="sporeling_tiny" value="2" >
+    </E>
+    <E key="wizard_dark" value="1" >
     </E>
     <E key="zombie" value="7" >
     </E>

@@ -1,16 +1,16 @@
-<Stats deaths="120" kills="50" player_kills="0" player_projectile_count="0" >
+<Stats deaths="136" kills="57" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
     <E key="NULL | " value="1" >
     </E>
-    <E key="NULL | $damage_drowning" value="8" >
+    <E key="NULL | $damage_drowning" value="10" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="22" >
+    <E key="NULL | $damage_explosion" value="23" >
     </E>
-    <E key="NULL | $damage_fire" value="23" >
+    <E key="NULL | $damage_fire" value="24" >
     </E>
     <E key="NULL | $damage_ice" value="1" >
     </E>
@@ -20,15 +20,19 @@
     </E>
     <E key="fungus_giga | $damage_melee" value="1" >
     </E>
+    <E key="hardmod_mummy | $damage_melee" value="1" >
+    </E>
     <E key="lukki_fungus | hit" value="2" >
     </E>
     <E key="miniblob | $damage_melee" value="2" >
+    </E>
+    <E key="necromancer_shop | $damage_projectile" value="1" >
     </E>
     <E key="player | $damage_drill" value="1" >
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
-    <E key="player | $damage_explosion" value="1" >
+    <E key="player | $damage_explosion" value="3" >
     </E>
     <E key="player | $damage_hitfx_curse" value="1" >
     </E>
@@ -38,11 +42,11 @@
     </E>
     <E key="player | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="21" >
+    <E key="player | $damage_projectile" value="24" >
     </E>
     <E key="player | $damage_rock_curse" value="12" >
     </E>
-    <E key="player | $damage_slice" value="6" >
+    <E key="player | $damage_slice" value="11" >
     </E>
     <E key="player | chop!" value="2" >
     </E>
@@ -60,6 +64,8 @@
   <kill_map>
     <E key="acidshooter" value="1" >
     </E>
+    <E key="bat" value="1" >
+    </E>
     <E key="beanpodupine" value="2" >
     </E>
     <E key="blob" value="3" >
@@ -74,15 +80,21 @@
     </E>
     <E key="hiisi_thief" value="1" >
     </E>
+    <E key="miner" value="1" >
+    </E>
     <E key="miniblob" value="23" >
     </E>
-    <E key="rat" value="8" >
+    <E key="rat" value="9" >
+    </E>
+    <E key="shotgunner" value="3" >
     </E>
     <E key="slime_ghoul" value="1" >
     </E>
     <E key="slimeshooter" value="1" >
     </E>
     <E key="waterskull" value="2" >
+    </E>
+    <E key="wizard_dark" value="1" >
     </E>
     <E key="zombie" value="3" >
     </E>

@@ -1,4 +1,4 @@
-<Stats deaths="465" kills="318" player_kills="0" player_projectile_count="0" >
+<Stats deaths="477" kills="321" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_drowning" value="6" >
     </E>
-    <E key="NULL | $damage_electricity" value="11" >
+    <E key="NULL | $damage_electricity" value="12" >
     </E>
     <E key="NULL | $damage_explosion" value="63" >
     </E>
@@ -16,7 +16,9 @@
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
-    <E key="NULL | $damage_radioactive" value="30" >
+    <E key="NULL | $damage_radioactive" value="31" >
+    </E>
+    <E key="NULL | $damage_water" value="1" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="1" >
     </E>
@@ -30,7 +32,7 @@
     </E>
     <E key="NULL | damage from material: acid" value="8" >
     </E>
-    <E key="NULL | damage from material: freezing liquid" value="6" >
+    <E key="NULL | damage from material: freezing liquid" value="7" >
     </E>
     <E key="NULL | damage from material: freezing vapour" value="5" >
     </E>
@@ -70,17 +72,17 @@
     </E>
     <E key="player | $damage_drill" value="4" >
     </E>
-    <E key="player | $damage_electricity" value="6" >
+    <E key="player | $damage_electricity" value="7" >
     </E>
     <E key="player | $damage_explosion" value="21" >
     </E>
     <E key="player | $damage_fire" value="6" >
     </E>
-    <E key="player | $damage_ice" value="15" >
+    <E key="player | $damage_ice" value="16" >
     </E>
     <E key="player | $damage_melee" value="10" >
     </E>
-    <E key="player | $damage_projectile" value="124" >
+    <E key="player | $damage_projectile" value="129" >
     </E>
     <E key="player | $damage_rock_curse" value="1" >
     </E>
@@ -100,7 +102,7 @@
     </E>
     <E key="tank_rocket | $damage_projectile" value="1" >
     </E>
-    <E key="thundermage | $damage_explosion" value="2" >
+    <E key="thundermage | $damage_explosion" value="3" >
     </E>
     <E key="wizard_hearty | $damage_projectile" value="1" >
     </E>
@@ -148,7 +150,7 @@
     </E>
     <E key="pollen" value="37" >
     </E>
-    <E key="rat" value="143" >
+    <E key="rat" value="146" >
     </E>
     <E key="scavenger_civilian" value="1" >
     </E>

@@ -1,0 +1,22 @@
+<Stats deaths="25" kills="11" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="3" >
+    </E>
+    <E key="NULL | damage from material: Water" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="1" >
+    </E>
+    <E key="hardmod_fungal_miner | $damage_explosion" value="2" >
+    </E>
+    <E key="player | $damage_projectile" value="16" >
+    </E>
+    <E key="player | $damage_slice" value="2" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="hardmod_fungal_longleg" value="9" >
+    </E>
+    <E key="hardmod_fungal_miner" value="2" >
+    </E>
+  </kill_map>
+</Stats>

@@ -1,16 +1,18 @@
-<Stats deaths="109" kills="2" player_kills="0" player_projectile_count="0" >
+<Stats deaths="114" kills="3" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_electricity" value="4" >
+    <E key="NULL | $damage_electricity" value="5" >
     </E>
     <E key="NULL | $damage_explosion" value="8" >
     </E>
-    <E key="NULL | $damage_fire" value="24" >
+    <E key="NULL | $damage_fire" value="25" >
     </E>
     <E key="NULL | $damage_physicshit" value="9" >
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
     <E key="NULL | $damage_radioactive" value="13" >
+    </E>
+    <E key="NULL | $damage_water" value="1" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="1" >
     </E>
@@ -34,6 +36,8 @@
     </E>
     <E key="player | $damage_curse" value="1" >
     </E>
+    <E key="player | $damage_electricity" value="1" >
+    </E>
     <E key="player | $damage_explosion" value="4" >
     </E>
     <E key="player | $damage_melee" value="2" >
@@ -42,7 +46,7 @@
     </E>
     <E key="player | $damage_radioactive" value="1" >
     </E>
-    <E key="player | $damage_slice" value="1" >
+    <E key="player | $damage_slice" value="2" >
     </E>
     <E key="worm | worm bite" value="2" >
     </E>
@@ -52,7 +56,7 @@
     </E>
   </death_map>
   <kill_map>
-    <E key="bigzombie" value="1" >
+    <E key="bigzombie" value="2" >
     </E>
     <E key="miner_alcohol" value="1" >
     </E>

@@ -1,16 +1,16 @@
-<Stats deaths="824" kills="60" player_kills="1" player_projectile_count="0" >
+<Stats deaths="880" kills="72" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="7" >
     </E>
     <E key="NULL | " value="9" >
     </E>
-    <E key="NULL | $damage_drowning" value="7" >
+    <E key="NULL | $damage_drowning" value="12" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
     <E key="NULL | $damage_explosion" value="34" >
     </E>
-    <E key="NULL | $damage_fire" value="103" >
+    <E key="NULL | $damage_fire" value="109" >
     </E>
     <E key="NULL | $damage_melee" value="1" >
     </E>
@@ -30,7 +30,9 @@
     </E>
     <E key="NULL | damage from material: lava" value="21" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="1" >
+    <E key="NULL | damage from material: toxic gas" value="7" >
+    </E>
+    <E key="ant | $damage_melee" value="1" >
     </E>
     <E key="bat | $damage_melee" value="4" >
     </E>
@@ -66,9 +68,9 @@
     </E>
     <E key="player | $damage_drill" value="6" >
     </E>
-    <E key="player | $damage_explosion" value="24" >
+    <E key="player | $damage_explosion" value="30" >
     </E>
-    <E key="player | $damage_fire" value="11" >
+    <E key="player | $damage_fire" value="13" >
     </E>
     <E key="player | $damage_ice" value="5" >
     </E>
@@ -76,9 +78,9 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="235" >
+    <E key="player | $damage_projectile" value="256" >
     </E>
-    <E key="player | $damage_slice" value="40" >
+    <E key="player | $damage_slice" value="47" >
     </E>
     <E key="player | chop!" value="1" >
     </E>
@@ -100,7 +102,11 @@
     </E>
     <E key="shotgunner | $damage_melee" value="2" >
     </E>
+    <E key="shotgunner | $damage_projectile" value="1" >
+    </E>
     <E key="slimeshooter | $damage_explosion" value="2" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="1" >
     </E>
     <E key="sunbaby | $damage_sun" value="4" >
     </E>
@@ -114,7 +120,7 @@
     </E>
     <E key="crawler" value="1" >
     </E>
-    <E key="firebug" value="14" >
+    <E key="firebug" value="16" >
     </E>
     <E key="forsaken_eye" value="1" >
     </E>
@@ -124,11 +130,11 @@
     </E>
     <E key="player" value="1" >
     </E>
-    <E key="rat" value="30" >
+    <E key="rat" value="39" >
     </E>
     <E key="scavenger_heal" value="1" >
     </E>
-    <E key="shotgunner" value="2" >
+    <E key="shotgunner" value="3" >
     </E>
     <E key="zombie" value="3" >
     </E>

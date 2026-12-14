@@ -1,10 +1,10 @@
-<Stats deaths="322" kills="248" player_kills="1" player_projectile_count="0" >
+<Stats deaths="343" kills="259" player_kills="2" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
     <E key="NULL | " value="6" >
     </E>
-    <E key="NULL | $damage_drowning" value="20" >
+    <E key="NULL | $damage_drowning" value="23" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
@@ -18,7 +18,7 @@
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
-    <E key="NULL | $damage_radioactive" value="32" >
+    <E key="NULL | $damage_radioactive" value="36" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="1" >
     </E>
@@ -36,7 +36,7 @@
     </E>
     <E key="firemage_weak | $damage_melee" value="1" >
     </E>
-    <E key="longleg | $damage_melee" value="4" >
+    <E key="longleg | $damage_melee" value="5" >
     </E>
     <E key="miner_weak | $damage_explosion" value="7" >
     </E>
@@ -46,9 +46,9 @@
     </E>
     <E key="player | $damage_fire" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="110" >
+    <E key="player | $damage_projectile" value="114" >
     </E>
-    <E key="player | $damage_slice" value="12" >
+    <E key="player | $damage_slice" value="19" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="3" >
     </E>
@@ -72,7 +72,7 @@
     </E>
     <E key="worm_big | worm bite" value="1" >
     </E>
-    <E key="zombie_weak | $damage_melee" value="1" >
+    <E key="zombie_weak | $damage_melee" value="3" >
     </E>
   </death_map>
   <kill_map>
@@ -92,7 +92,7 @@
     </E>
     <E key="miner_weak" value="1" >
     </E>
-    <E key="player" value="1" >
+    <E key="player" value="2" >
     </E>
     <E key="poring" value="3" >
     </E>
@@ -110,7 +110,7 @@
     </E>
     <E key="zombie_water" value="14" >
     </E>
-    <E key="zombie_weak" value="133" >
+    <E key="zombie_weak" value="143" >
     </E>
   </kill_map>
 </Stats>

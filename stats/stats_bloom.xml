@@ -1,4 +1,4 @@
-<Stats deaths="158" kills="36" player_kills="0" player_projectile_count="0" >
+<Stats deaths="164" kills="36" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="8" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="8" >
     </E>
-    <E key="NULL | $damage_fire" value="26" >
+    <E key="NULL | $damage_fire" value="29" >
     </E>
     <E key="NULL | $damage_physicshit" value="4" >
     </E>
@@ -38,6 +38,8 @@
     </E>
     <E key="player | $damage_drill" value="2" >
     </E>
+    <E key="player | $damage_electricity" value="2" >
+    </E>
     <E key="player | $damage_explosion" value="6" >
     </E>
     <E key="player | $damage_ice" value="2" >
@@ -49,6 +51,8 @@
     <E key="player | $damage_slice" value="5" >
     </E>
     <E key="player | chop!" value="2" >
+    </E>
+    <E key="playerghost | $damage_projectile" value="1" >
     </E>
     <E key="random_spell_chaotic | $damage_explosion" value="1" >
     </E>

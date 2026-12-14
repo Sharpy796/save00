@@ -1,20 +1,20 @@
-<Stats deaths="563" kills="180" player_kills="1" player_projectile_count="0" >
+<Stats deaths="594" kills="196" player_kills="3" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
     <E key="NULL | " value="13" >
     </E>
-    <E key="NULL | $damage_drowning" value="5" >
+    <E key="NULL | $damage_drowning" value="6" >
     </E>
     <E key="NULL | $damage_electricity" value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="185" >
+    <E key="NULL | $damage_explosion" value="187" >
     </E>
     <E key="NULL | $damage_fire" value="15" >
     </E>
     <E key="NULL | $damage_melee" value="1" >
     </E>
-    <E key="NULL | $damage_physicshit" value="16" >
+    <E key="NULL | $damage_physicshit" value="17" >
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
@@ -24,7 +24,7 @@
     </E>
     <E key="NULL | damage from material: freezing liquid" value="4" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="6" >
+    <E key="NULL | damage from material: freezing vapour" value="7" >
     </E>
     <E key="NULL | damage from material: lava" value="1" >
     </E>
@@ -54,7 +54,7 @@
     </E>
     <E key="mexxi | $damage_projectile" value="1" >
     </E>
-    <E key="miner | $damage_explosion" value="4" >
+    <E key="miner | $damage_explosion" value="5" >
     </E>
     <E key="miner_weak | $damage_explosion" value="3" >
     </E>
@@ -64,7 +64,7 @@
     </E>
     <E key="player | $damage_drill" value="2" >
     </E>
-    <E key="player | $damage_electricity" value="1" >
+    <E key="player | $damage_electricity" value="2" >
     </E>
     <E key="player | $damage_explosion" value="10" >
     </E>
@@ -74,11 +74,11 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="109" >
+    <E key="player | $damage_projectile" value="118" >
     </E>
     <E key="player | $damage_rock_curse" value="10" >
     </E>
-    <E key="player | $damage_slice" value="23" >
+    <E key="player | $damage_slice" value="34" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="3" >
     </E>
@@ -104,7 +104,7 @@
     </E>
     <E key="shotgunner | $damage_projectile" value="8" >
     </E>
-    <E key="slimeshooter | $damage_explosion" value="7" >
+    <E key="slimeshooter | $damage_explosion" value="9" >
     </E>
     <E key="slimeshooter_nontoxic | $damage_explosion" value="1" >
     </E>
@@ -112,13 +112,15 @@
     </E>
     <E key="tank | $damage_explosion" value="1" >
     </E>
-    <E key="tank | $damage_projectile" value="1" >
+    <E key="tank | $damage_projectile" value="2" >
     </E>
     <E key="tank_rocket | $damage_projectile" value="1" >
     </E>
     <E key="tentacler | $damage_melee" value="1" >
     </E>
     <E key="thundermage | $damage_electricity" value="2" >
+    </E>
+    <E key="wizard_dark | $damage_projectile" value="1" >
     </E>
     <E key="wizard_swapper | $damage_explosion" value="1" >
     </E>
@@ -142,7 +144,7 @@
     </E>
     <E key="axeman" value="2" >
     </E>
-    <E key="bat" value="2" >
+    <E key="bat" value="3" >
     </E>
     <E key="bigfirebug" value="1" >
     </E>
@@ -164,17 +166,25 @@
     </E>
     <E key="graham_miner_gasser" value="1" >
     </E>
+    <E key="hardmod_fungal_longleg" value="2" >
+    </E>
+    <E key="mine" value="1" >
+    </E>
     <E key="miniblob" value="6" >
     </E>
     <E key="pebble_physics" value="1" >
     </E>
     <E key="pipe_bomb" value="1" >
     </E>
-    <E key="player" value="1" >
+    <E key="player" value="3" >
     </E>
-    <E key="radioactive_blob_trail" value="1" >
+    <E key="potion_alchemist" value="1" >
     </E>
-    <E key="rat" value="116" >
+    <E key="radioactive_blob_trail" value="2" >
+    </E>
+    <E key="rat" value="121" >
+    </E>
+    <E key="ring_of_returning" value="1" >
     </E>
     <E key="scavenger_grenade" value="1" >
     </E>
@@ -184,7 +194,7 @@
     </E>
     <E key="skeleton" value="1" >
     </E>
-    <E key="slimeshooter" value="7" >
+    <E key="slimeshooter" value="9" >
     </E>
     <E key="whisp" value="6" >
     </E>

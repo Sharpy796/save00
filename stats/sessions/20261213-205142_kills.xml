@@ -1,0 +1,52 @@
+<Stats deaths="1" kills="135" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="slimeshooter | $damage_explosion" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="ant" value="1" >
+    </E>
+    <E key="bat" value="10" >
+    </E>
+    <E key="bigfirebug" value="2" >
+    </E>
+    <E key="firebug" value="25" >
+    </E>
+    <E key="firebugnest" value="1" >
+    </E>
+    <E key="fish" value="1" >
+    </E>
+    <E key="goblin_bomb" value="2" >
+    </E>
+    <E key="hardmod_fungal_giantshooter" value="1" >
+    </E>
+    <E key="hardmod_fungal_longleg" value="14" >
+    </E>
+    <E key="hardmod_fungal_miner" value="12" >
+    </E>
+    <E key="hardmod_fungal_shotgunner" value="3" >
+    </E>
+    <E key="hardmod_fungal_skull" value="1" >
+    </E>
+    <E key="hardmod_fungal_slimeshooter" value="7" >
+    </E>
+    <E key="hardmod_fungal_zombie" value="24" >
+    </E>
+    <E key="miner" value="5" >
+    </E>
+    <E key="miniblob" value="1" >
+    </E>
+    <E key="pollen" value="1" >
+    </E>
+    <E key="rat" value="5" >
+    </E>
+    <E key="shotgunner" value="7" >
+    </E>
+    <E key="slimeshooter" value="9" >
+    </E>
+    <E key="tentacler_small" value="1" >
+    </E>
+    <E key="wizard_dark" value="2" >
+    </E>
+  </kill_map>
+</Stats>

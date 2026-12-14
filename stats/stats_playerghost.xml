@@ -1,4 +1,4 @@
-<Stats deaths="11" kills="12" player_kills="0" player_projectile_count="0" >
+<Stats deaths="11" kills="21" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_explosion" value="2" >
     </E>
@@ -14,13 +14,23 @@
     </E>
   </death_map>
   <kill_map>
+    <E key="bloom" value="1" >
+    </E>
     <E key="conduit" value="1" >
     </E>
     <E key="fallen_alchemist" value="1" >
     </E>
+    <E key="fly" value="5" >
+    </E>
+    <E key="frog_big" value="1" >
+    </E>
     <E key="longleg" value="1" >
     </E>
+    <E key="lukki_eggs" value="1" >
+    </E>
     <E key="lukki_longleg" value="1" >
+    </E>
+    <E key="physics_torch_stand" value="1" >
     </E>
     <E key="shotgunner_weak" value="1" >
     </E>

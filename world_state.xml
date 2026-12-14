@@ -1,7 +1,7 @@
 <Entity 
   _version="1" 
   name="unknown" 
-  serialize="1" 
+  serialize="0" 
   tags="world_state" >
   <_Transform 
     position.x="0" 
@@ -19,13 +19,13 @@
     EVERYTHING_TO_GOLD="0" 
     INFINITE_GOLD_HAPPENING="0" 
     _enabled="1" 
-    clouds_01_target="21.7256" 
-    clouds_02_target="9.34484" 
+    clouds_01_target="37.7144" 
+    clouds_02_target="45.2253" 
     consume_actions="1" 
     damage_flash_multiplier="1" 
-    day_count="5" 
-    fog="0.401735" 
-    fog_target="0.406726" 
+    day_count="6" 
+    fog="0" 
+    fog_target="0" 
     global_genome_relations_modifier="0" 
     gore_multiplier="1" 
     gradient_sky_alpha_target="0" 
@@ -47,28 +47,24 @@
     player_did_damage_over_1milj="0" 
     player_did_infinite_spell_count="0" 
     player_living_with_minus_hp="0" 
-    player_polymorph_count="0" 
-    player_polymorph_random_count="0" 
+    player_polymorph_count="3" 
+    player_polymorph_random_count="2" 
     player_spawn_location.x="0" 
     player_spawn_location.y="0" 
-    rain="0.401735" 
-    rain_target="0.406726" 
-    session_stat_file="??STA/sessions/20261207-222652" 
+    rain="0.25044" 
+    rain_target="0.255426" 
+    session_stat_file="??STA/sessions/20261213-224542" 
     sky_sunset_alpha_target="1" 
-    time="0.313558" 
+    time="0.361593" 
     time_dt="1" 
-    time_total="4.41878" 
+    time_total="6.30523" 
     trick_kill_gold_multiplier="2" 
     twitch_has_been_active_during_this_run="1" 
-    wind="-0.211593" 
-    wind_speed="-12.6956" 
+    wind="0.0189133" 
+    wind_speed="1.1348" 
     wind_speed_sin="3" 
     wind_speed_sin_t="10" >
     <lua_globals>
-      <E 
-        key="HELPLESS_KILLS" 
-        value="8" >
-      </E>
       <E 
         key="HOLY_MOUNTAIN_DEPTH" 
         value="5" >
@@ -86,12 +82,40 @@
         value="1" >
       </E>
       <E 
+        key="PERK_PICKED_PEACE_WITH_GODS_PICKUP_COUNT" 
+        value="1" >
+      </E>
+      <E 
+        key="PERK_PICKED_PROJECTILE_HOMING_SHOOTER_PICKUP_COUNT" 
+        value="1" >
+      </E>
+      <E 
+        key="PLAYER_HALO_LEVEL" 
+        value="1" >
+      </E>
+      <E 
         key="TEMPLE_ACTIVE_-359_1307" 
         value="1" >
       </E>
       <E 
+        key="TEMPLE_ACTIVE_-359_2843" 
+        value="1" >
+      </E>
+      <E 
+        key="TEMPLE_LEAKED_0_2" 
+        value="1" >
+      </E>
+      <E 
         key="TEMPLE_NEXT_PERK_INDEX" 
-        value="4" >
+        value="7" >
+      </E>
+      <E 
+        key="TEMPLE_PEACE_WITH_GODS" 
+        value="1" >
+      </E>
+      <E 
+        key="TEMPLE_SPAWN_GUARDIAN" 
+        value="0" >
       </E>
       <E 
         key="config_lib_mod_button_reservation" 
@@ -111,43 +135,39 @@
       </E>
       <E 
         key="felceis_last_biome_frame" 
-        value="64620" >
+        value="142680" >
       </E>
       <E 
-        key="felcesis_$biome_fungicave_count" 
+        key="felcesis_$biome_excavationsite_count" 
         value="1" >
       </E>
       <E 
-        key="felcesis_$hardmod_biomename_sand_pits_count" 
+        key="felcesis_$biome_snowcave_count" 
         value="1" >
       </E>
       <E 
         key="felcesis_biomes_visited" 
-        value="3" >
+        value="2.75" >
       </E>
       <E 
         key="felcesis_damage_taken_from_explosion" 
-        value="6" >
-      </E>
-      <E 
-        key="felcesis_damage_taken_from_fire" 
-        value="5.266971703618" >
+        value="2.5" >
       </E>
       <E 
         key="felcesis_damage_taken_from_projectile" 
-        value="4.6000000089406" >
+        value="9.4599999412894" >
       </E>
       <E 
         key="felcesis_last_biome" 
-        value="$hardmod_biomename_sand_pits" >
+        value="$biome_holymountain" >
       </E>
       <E 
         key="felcesis_last_death" 
-        value="161778" >
+        value="142914" >
       </E>
       <E 
         key="felcesis_last_possession" 
-        value="161460" >
+        value="141300" >
       </E>
       <E 
         key="felcesis_total_deaths" 
@@ -158,24 +178,8 @@
         value="3" >
       </E>
       <E 
-        key="hardmod.judgement.kills" 
-        value="4" >
-      </E>
-      <E 
-        key="hardmod.judgement.kills.fish" 
-        value="2" >
-      </E>
-      <E 
-        key="hardmod.judgement.kills.sheep" 
-        value="1" >
-      </E>
-      <E 
-        key="hardmod.judgement.kills.sheep_bat" 
-        value="1" >
-      </E>
-      <E 
         key="hardmod_player_new_biome_name" 
-        value="$hardmod_biomename_sand_pits" >
+        value="$biome_holymountain" >
       </E>
       <E 
         key="linking_fungal_shift" 
@@ -255,6 +259,10 @@
       </E>
       <E 
         key="random_twitch_user" 
+        value="UserKUserK,#8A2BE2,false,false,false:" >
+      </E>
+      <E 
+        key="random_twitch_user_used" 
         value="" >
       </E>
       <E 
@@ -291,11 +299,11 @@
       </E>
       <E 
         key="visited_biomes" 
-        value="$biome_holymountain,$biome_fungicave,$hardmod_biomename_sand_pits,$biome_holymou" >
+        value="$biome_snowcave,$biome_excavationsite,$biome_holymountain,_EMPTY_,$hardmod_biome" >
       </E>
       <E 
         key="visited_biomes_count" 
-        value="8" >
+        value="6" >
       </E>
     </lua_globals>
     <pending_portals>
@@ -329,82 +337,43 @@
         felcesis__EMPTY__visited
       </string>
       <string>
-        new_kill_hardmod_fungal_zombie
-      </string>
-      <string>
-        new_perk_picked_enemyperk_hardmod_vigour
-      </string>
-      <string>
-        new_kill_hardmod_fungal_miner
-      </string>
-      <string>
-        new_kill_hardmod_fungal_longleg
-      </string>
-      <string>
         felcesis_$hardmod_biomename_infested_mines_visited
-      </string>
-      <string>
-        new_perk_picked_enemyperk_hardmod_wet_aura
-      </string>
-      <string>
-        new_perk_picked_enemyperk_hardmod_more_blood
-      </string>
-      <string>
-        new_kill_hardmod_fungal_slimeshooter
-      </string>
-      <string>
-        new_perk_picked_enemyperk_hardmod_thunderlord
-      </string>
-      <string>
-        new_kill_hardmod_fungal_shotgunner
-      </string>
-      <string>
-        new_perk_picked_enemyperk_hardmod_dry_spell
-      </string>
-      <string>
-        new_kill_hardmod_fungal_firemage
-      </string>
-      <string>
-        new_perk_picked_enemyperk_hardmod_cold_blood
-      </string>
-      <string>
-        PERK_VAMPIRISM
-      </string>
-      <string>
-        PERK_LEVITATION_TRAIL
-      </string>
-      <string>
-        PERK_INVISIBILITY
-      </string>
-      <string>
-        new_kill_hardmod_mummy
       </string>
       <string>
         felcesis_haunting_started
       </string>
       <string>
-        felcesis_$hardmod_biomename_sand_pits_visited
+        PERK_EXTRA_PERK
       </string>
       <string>
-        new_perk_picked_enemyperk_hardmod_magic_resistance
+        PERK_PEACE_WITH_GODS
       </string>
       <string>
-        new_action_explosion
+        PERK_ELECTRICITY
       </string>
       <string>
-        new_perk_picked_enemyperk_hardmod_explosion_immunity
+        PERK_PICKED_PEACE_WITH_GODS
       </string>
       <string>
-        new_kill_sand_bomb
+        new_action_hardmod_echo_shot
       </string>
       <string>
-        new_action_hardmod_random_burst
+        PERK_HARDMOD_ITEM_IMMUNITIES
       </string>
       <string>
-        new_perk_picked_enemyperk_hardmod_damage_buffer
+        PERK_PROJECTILE_HOMING_SHOOTER
       </string>
       <string>
-        new_perk_picked_enemyperk_hardmod_dark_flames
+        PERK_REVENGE_BULLET
+      </string>
+      <string>
+        PERK_PICKED_PROJECTILE_HOMING_SHOOTER
+      </string>
+      <string>
+        felcesis_$biome_snowcave_visited
+      </string>
+      <string>
+        new_action_hardmod_pinpointer
       </string>
     </flags>
     <changed_materials>
@@ -415,7 +384,7 @@
   <Entity 
     _version="1" 
     name="player_stats" 
-    serialize="1" 
+    serialize="0" 
     tags="" >
     <_Transform 
       position.x="0" 

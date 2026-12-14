@@ -1,0 +1,30 @@
+<Stats deaths="46" kills="353" player_kills="0" player_projectile_count="0" >
+  <death_map>
+    <E key="NULL | $damage_drowning" value="4" >
+    </E>
+    <E key="NULL | $damage_explosion" value="4" >
+    </E>
+    <E key="NULL | damage from material: acid" value="1" >
+    </E>
+    <E key="hardmod_fungal_miner | $damage_explosion" value="3" >
+    </E>
+    <E key="hardmod_fungal_miner | $damage_melee" value="6" >
+    </E>
+    <E key="player | $damage_physicshit" value="1" >
+    </E>
+    <E key="player | $damage_projectile" value="25" >
+    </E>
+    <E key="slimeshooter | $damage_melee" value="1" >
+    </E>
+    <E key="slimeshooter | $damage_projectile" value="1" >
+    </E>
+  </death_map>
+  <kill_map>
+    <E key="hardmod_fungal_shotgunner" value="1" >
+    </E>
+    <E key="hardmod_fungal_zombie" value="3" >
+    </E>
+    <E key="pollen" value="349" >
+    </E>
+  </kill_map>
+</Stats>

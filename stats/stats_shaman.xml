@@ -1,10 +1,12 @@
-<Stats deaths="40" kills="14" player_kills="0" player_projectile_count="0" >
+<Stats deaths="45" kills="15" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="6" >
     </E>
-    <E key="NULL | $damage_explosion" value="2" >
+    <E key="NULL | $damage_explosion" value="3" >
     </E>
     <E key="NULL | $damage_physicshit" value="3" >
+    </E>
+    <E key="NULL | $damage_water" value="1" >
     </E>
     <E key="drone_mini | $damage_projectile" value="2" >
     </E>
@@ -12,7 +14,9 @@
     </E>
     <E key="giant_centipede | worm bite" value="1" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="1" >
+    <E key="miner_weak | $damage_explosion" value="2" >
+    </E>
+    <E key="player | $damage_electricity" value="1" >
     </E>
     <E key="player | $damage_explosion" value="1" >
     </E>
@@ -20,7 +24,7 @@
     </E>
     <E key="player | $damage_rock_curse" value="3" >
     </E>
-    <E key="player | $damage_slice" value="2" >
+    <E key="player | $damage_slice" value="3" >
     </E>
     <E key="player_rng_items | $damage_projectile" value="1" >
     </E>
@@ -37,6 +41,8 @@
     <E key="longleg" value="2" >
     </E>
     <E key="miner" value="1" >
+    </E>
+    <E key="miner_weak" value="1" >
     </E>
     <E key="physics_torch_stand_purple" value="1" >
     </E>
