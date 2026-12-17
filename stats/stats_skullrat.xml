@@ -1,16 +1,16 @@
-<Stats deaths="153" kills="41" player_kills="0" player_projectile_count="0" >
+<Stats deaths="191" kills="43" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
-    <E key="NULL | $damage_electricity" value="4" >
+    <E key="NULL | $damage_electricity" value="14" >
     </E>
-    <E key="NULL | $damage_fire" value="9" >
+    <E key="NULL | $damage_fire" value="11" >
     </E>
     <E key="NULL | $damage_physicshit" value="9" >
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
-    <E key="NULL | $damage_water" value="1" >
+    <E key="NULL | $damage_water" value="3" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="2" >
     </E>
@@ -18,9 +18,9 @@
     </E>
     <E key="NULL | damage from material: Cursed rock" value="6" >
     </E>
-    <E key="NULL | damage from material: lava" value="12" >
+    <E key="NULL | damage from material: lava" value="13" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="6" >
+    <E key="NULL | damage from material: toxic gas" value="8" >
     </E>
     <E key="NULL | damage from material: toxic rock" value="1" >
     </E>
@@ -38,19 +38,21 @@
     </E>
     <E key="ice_ball_ray_enemy | $damage_explosion" value="1" >
     </E>
+    <E key="lukki_dark | $damage_curse" value="2" >
+    </E>
     <E key="plague_rats_rat | $damage_melee" value="2" >
     </E>
     <E key="player | $damage_electricity" value="5" >
     </E>
-    <E key="player | $damage_explosion" value="1" >
+    <E key="player | $damage_explosion" value="3" >
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
     <E key="player | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="60" >
+    <E key="player | $damage_projectile" value="73" >
     </E>
-    <E key="player | $damage_slice" value="4" >
+    <E key="player | $damage_slice" value="5" >
     </E>
     <E key="scavenger_gas | $damage_projectile" value="1" >
     </E>
@@ -62,11 +64,13 @@
     </E>
     <E key="worm_big | worm bite" value="2" >
     </E>
+    <E key="worm_skull | worm bite" value="3" >
+    </E>
     <E key="wraith_returner_apotheosis | $damage_explosion" value="1" >
     </E>
   </death_map>
   <kill_map>
-    <E key="acidshooter" value="1" >
+    <E key="acidshooter" value="2" >
     </E>
     <E key="alchemist" value="1" >
     </E>
@@ -99,6 +103,8 @@
     <E key="tentacler_small" value="3" >
     </E>
     <E key="whisp" value="1" >
+    </E>
+    <E key="wizard_dark" value="1" >
     </E>
     <E key="wizard_manaeater" value="1" >
     </E>

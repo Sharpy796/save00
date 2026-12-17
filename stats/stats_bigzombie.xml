@@ -1,4 +1,4 @@
-<Stats deaths="124" kills="41" player_kills="0" player_projectile_count="0" >
+<Stats deaths="128" kills="42" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="10" >
     </E>
-    <E key="NULL | $damage_fire" value="15" >
+    <E key="NULL | $damage_fire" value="16" >
     </E>
     <E key="NULL | $damage_physicshit" value="4" >
     </E>
@@ -21,6 +21,10 @@
     <E key="NULL | damage from material: acid" value="7" >
     </E>
     <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="1" >
     </E>
     <E key="blindgazer | $damage_projectile" value="1" >
     </E>
@@ -50,7 +54,7 @@
     </E>
     <E key="scavenger_glue | $damage_melee" value="1" >
     </E>
-    <E key="scavenger_grenade | $damage_projectile" value="2" >
+    <E key="scavenger_grenade | $damage_projectile" value="3" >
     </E>
     <E key="scavenger_leader | $damage_explosion" value="1" >
     </E>
@@ -78,7 +82,7 @@
     </E>
     <E key="glue" value="12" >
     </E>
-    <E key="miniblob" value="2" >
+    <E key="miniblob" value="3" >
     </E>
     <E key="plague_rats_rat" value="1" >
     </E>

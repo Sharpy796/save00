@@ -1,4 +1,4 @@
-<Stats deaths="514" kills="498" player_kills="0" player_projectile_count="0" >
+<Stats deaths="517" kills="505" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_drowning" value="4" >
     </E>
-    <E key="NULL | $damage_electricity" value="7" >
+    <E key="NULL | $damage_electricity" value="8" >
     </E>
     <E key="NULL | $damage_explosion" value="46" >
     </E>
@@ -56,7 +56,7 @@
     </E>
     <E key="player | $damage_melee" value="10" >
     </E>
-    <E key="player | $damage_projectile" value="124" >
+    <E key="player | $damage_projectile" value="126" >
     </E>
     <E key="player | $damage_rock_curse" value="31" >
     </E>
@@ -150,17 +150,19 @@
     </E>
     <E key="radioactive_blob_trail" value="1" >
     </E>
-    <E key="rat" value="176" >
+    <E key="rat" value="177" >
     </E>
     <E key="scavenger_glue" value="6" >
     </E>
-    <E key="scavenger_grenade" value="16" >
+    <E key="scavenger_grenade" value="20" >
     </E>
     <E key="scavenger_laser" value="1" >
     </E>
+    <E key="scavenger_leader" value="1" >
+    </E>
     <E key="scavenger_mine" value="1" >
     </E>
-    <E key="scavenger_smg" value="20" >
+    <E key="scavenger_smg" value="21" >
     </E>
     <E key="shotgunner" value="22" >
     </E>

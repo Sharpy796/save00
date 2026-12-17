@@ -1,14 +1,14 @@
-<Stats deaths="3541" kills="82" player_kills="0" player_projectile_count="0" >
+<Stats deaths="3601" kills="83" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
     <E key="NULL | " value="97" >
     </E>
-    <E key="NULL | $damage_drowning" value="94" >
+    <E key="NULL | $damage_drowning" value="96" >
     </E>
-    <E key="NULL | $damage_electricity" value="64" >
+    <E key="NULL | $damage_electricity" value="72" >
     </E>
-    <E key="NULL | $damage_explosion" value="242" >
+    <E key="NULL | $damage_explosion" value="252" >
     </E>
     <E key="NULL | $damage_fire" value="91" >
     </E>
@@ -16,13 +16,13 @@
     </E>
     <E key="NULL | $damage_melee" value="2" >
     </E>
-    <E key="NULL | $damage_physicshit" value="104" >
+    <E key="NULL | $damage_physicshit" value="105" >
     </E>
     <E key="NULL | $damage_projectile" value="8" >
     </E>
     <E key="NULL | $damage_slice" value="1" >
     </E>
-    <E key="NULL | $damage_water" value="1" >
+    <E key="NULL | $damage_water" value="2" >
     </E>
     <E key="NULL | $status_apotheosis_hex_water_name" value="1" >
     </E>
@@ -54,7 +54,7 @@
     </E>
     <E key="NULL | damage from material: toxic gas" value="7" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="19" >
+    <E key="NULL | damage from material: toxic rock" value="23" >
     </E>
     <E key="acidshooter | $damage_projectile" value="8" >
     </E>
@@ -132,7 +132,7 @@
     </E>
     <E key="forsaken_eye | $damage_projectile" value="2" >
     </E>
-    <E key="frog | $damage_melee" value="8" >
+    <E key="frog | $damage_melee" value="9" >
     </E>
     <E key="frog_big | $damage_melee" value="6" >
     </E>
@@ -196,7 +196,7 @@
     </E>
     <E key="iceskull | $damage_explosion" value="30" >
     </E>
-    <E key="iceskull | $damage_ice" value="104" >
+    <E key="iceskull | $damage_ice" value="105" >
     </E>
     <E key="iceskull | $damage_melee" value="42" >
     </E>
@@ -266,7 +266,7 @@
     </E>
     <E key="player | $damage_electricity" value="4" >
     </E>
-    <E key="player | $damage_explosion" value="65" >
+    <E key="player | $damage_explosion" value="84" >
     </E>
     <E key="player | $damage_fire" value="4" >
     </E>
@@ -276,7 +276,7 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="242" >
+    <E key="player | $damage_projectile" value="244" >
     </E>
     <E key="player | $damage_radioactive" value="1" >
     </E>
@@ -310,7 +310,7 @@
     </E>
     <E key="roboguard | $damage_explosion" value="3" >
     </E>
-    <E key="roboguard | $damage_melee" value="3" >
+    <E key="roboguard | $damage_melee" value="4" >
     </E>
     <E key="roboguard | $damage_projectile" value="6" >
     </E>
@@ -324,21 +324,21 @@
     </E>
     <E key="scavenger_glue | $damage_projectile" value="9" >
     </E>
-    <E key="scavenger_grenade | $damage_melee" value="48" >
+    <E key="scavenger_grenade | $damage_melee" value="50" >
     </E>
-    <E key="scavenger_grenade | $damage_projectile" value="116" >
+    <E key="scavenger_grenade | $damage_projectile" value="117" >
     </E>
     <E key="scavenger_leader | $damage_explosion" value="4" >
     </E>
-    <E key="scavenger_leader | $damage_melee" value="1" >
+    <E key="scavenger_leader | $damage_melee" value="2" >
     </E>
     <E key="scavenger_leader | $damage_projectile" value="7" >
     </E>
     <E key="scavenger_poison | $damage_projectile" value="1" >
     </E>
-    <E key="scavenger_smg | $damage_explosion" value="50" >
+    <E key="scavenger_smg | $damage_explosion" value="52" >
     </E>
-    <E key="scavenger_smg | $damage_melee" value="31" >
+    <E key="scavenger_smg | $damage_melee" value="32" >
     </E>
     <E key="scavenger_smg | $damage_projectile" value="67" >
     </E>
@@ -348,9 +348,9 @@
     </E>
     <E key="shaman_greater_apotheosis | $damage_projectile" value="2" >
     </E>
-    <E key="shotgunner | $damage_melee" value="36" >
+    <E key="shotgunner | $damage_melee" value="37" >
     </E>
-    <E key="shotgunner | $damage_projectile" value="153" >
+    <E key="shotgunner | $damage_projectile" value="154" >
     </E>
     <E key="shotgunner_hell | $damage_melee" value="10" >
     </E>
@@ -364,7 +364,7 @@
     </E>
     <E key="slimeshooter | $damage_melee" value="4" >
     </E>
-    <E key="slimeshooter | $damage_projectile" value="80" >
+    <E key="slimeshooter | $damage_projectile" value="81" >
     </E>
     <E key="sniper | $damage_explosion" value="19" >
     </E>
@@ -509,6 +509,8 @@
     <E key="icicle_king" value="1" >
     </E>
     <E key="miner" value="1" >
+    </E>
+    <E key="miner_weak" value="1" >
     </E>
     <E key="rat" value="21" >
     </E>

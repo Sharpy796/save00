@@ -1,8 +1,8 @@
-<Stats deaths="86" kills="27" player_kills="0" player_projectile_count="0" >
+<Stats deaths="93" kills="29" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_electricity" value="5" >
+    <E key="NULL | $damage_electricity" value="9" >
     </E>
-    <E key="NULL | $damage_explosion" value="1" >
+    <E key="NULL | $damage_explosion" value="2" >
     </E>
     <E key="NULL | $damage_physicshit" value="4" >
     </E>
@@ -13,6 +13,8 @@
     <E key="NULL | damage from material: acid" value="1" >
     </E>
     <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="1" >
     </E>
     <E key="maggot | $damage_explosion" value="1" >
     </E>
@@ -26,7 +28,7 @@
     </E>
     <E key="player | $damage_melee" value="8" >
     </E>
-    <E key="player | $damage_projectile" value="41" >
+    <E key="player | $damage_projectile" value="42" >
     </E>
     <E key="player | $damage_rock_curse" value="2" >
     </E>
@@ -40,6 +42,8 @@
     </E>
   </death_map>
   <kill_map>
+    <E key="acidshot" value="1" >
+    </E>
     <E key="electrolukki" value="1" >
     </E>
     <E key="iceskull" value="2" >
@@ -52,7 +56,7 @@
     </E>
     <E key="shotgunner" value="1" >
     </E>
-    <E key="thunderskull" value="4" >
+    <E key="thunderskull" value="5" >
     </E>
     <E key="zombie" value="1" >
     </E>

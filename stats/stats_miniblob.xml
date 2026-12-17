@@ -1,24 +1,28 @@
-<Stats deaths="2789" kills="67" player_kills="0" player_projectile_count="0" >
+<Stats deaths="2906" kills="78" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="119" >
+    <E key="NULL | $damage_drowning" value="133" >
     </E>
-    <E key="NULL | $damage_electricity" value="146" >
+    <E key="NULL | $damage_electricity" value="198" >
     </E>
-    <E key="NULL | $damage_explosion" value="453" >
+    <E key="NULL | $damage_explosion" value="456" >
     </E>
     <E key="NULL | $damage_fire" value="5" >
     </E>
     <E key="NULL | $damage_melee" value="2" >
     </E>
-    <E key="NULL | $damage_physicshit" value="97" >
+    <E key="NULL | $damage_physicshit" value="100" >
     </E>
-    <E key="NULL | $damage_plasmabeam" value="9" >
+    <E key="NULL | $damage_plasmabeam" value="10" >
     </E>
     <E key="NULL | $damage_projectile" value="44" >
     </E>
     <E key="NULL | $damage_slice" value="1" >
     </E>
+    <E key="NULL | $damage_water" value="1" >
+    </E>
     <E key="acidshooter | $damage_melee" value="1" >
+    </E>
+    <E key="acidshooter | $damage_projectile" value="1" >
     </E>
     <E key="ant | $damage_melee" value="23" >
     </E>
@@ -32,13 +36,15 @@
     </E>
     <E key="beanpodupine | $damage_melee" value="1" >
     </E>
-    <E key="bigzombie | $damage_melee" value="2" >
+    <E key="bigzombie | $damage_melee" value="3" >
     </E>
     <E key="bigzombiehead | $damage_melee" value="1" >
     </E>
     <E key="bigzombietorso | $damage_explosion" value="5" >
     </E>
     <E key="bigzombietorso | $damage_melee" value="1" >
+    </E>
+    <E key="black_hole_big | " value="1" >
     </E>
     <E key="black_hole_big_singularitor | " value="1" >
     </E>
@@ -130,7 +136,7 @@
     </E>
     <E key="player | $damage_electricity" value="51" >
     </E>
-    <E key="player | $damage_explosion" value="136" >
+    <E key="player | $damage_explosion" value="142" >
     </E>
     <E key="player | $damage_fire" value="15" >
     </E>
@@ -138,11 +144,11 @@
     </E>
     <E key="player | $damage_melee" value="39" >
     </E>
-    <E key="player | $damage_projectile" value="702" >
+    <E key="player | $damage_projectile" value="719" >
     </E>
     <E key="player | $damage_rock_curse" value="130" >
     </E>
-    <E key="player | $damage_slice" value="48" >
+    <E key="player | $damage_slice" value="52" >
     </E>
     <E key="player | bzzt!" value="4" >
     </E>
@@ -160,7 +166,7 @@
     </E>
     <E key="roboguard | $damage_explosion" value="2" >
     </E>
-    <E key="roboguard | $damage_melee" value="1" >
+    <E key="roboguard | $damage_melee" value="3" >
     </E>
     <E key="roboguard | $damage_projectile" value="1" >
     </E>
@@ -168,7 +174,9 @@
     </E>
     <E key="scavenger_compressor_robot | $damage_projectile" value="1" >
     </E>
-    <E key="scavenger_glue | $damage_melee" value="10" >
+    <E key="scavenger_glue | $damage_melee" value="18" >
+    </E>
+    <E key="scavenger_glue | $damage_projectile" value="1" >
     </E>
     <E key="scavenger_grenade | $damage_projectile" value="1" >
     </E>
@@ -190,7 +198,7 @@
     </E>
     <E key="sniper | $damage_melee" value="9" >
     </E>
-    <E key="sniper | $damage_projectile" value="4" >
+    <E key="sniper | $damage_projectile" value="6" >
     </E>
     <E key="spearbot | $damage_holy" value="1" >
     </E>
@@ -261,6 +269,8 @@
     <E key="ceiling_fungus_minion" value="5" >
     </E>
     <E key="failed_alchemist_b" value="3" >
+    </E>
+    <E key="fish" value="11" >
     </E>
     <E key="fly" value="1" >
     </E>

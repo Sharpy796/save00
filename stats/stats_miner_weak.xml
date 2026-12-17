@@ -1,4 +1,4 @@
-<Stats deaths="715" kills="380" player_kills="0" player_projectile_count="0" >
+<Stats deaths="721" kills="382" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -10,7 +10,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="59" >
     </E>
-    <E key="NULL | $damage_fire" value="81" >
+    <E key="NULL | $damage_fire" value="83" >
     </E>
     <E key="NULL | $damage_melee" value="1" >
     </E>
@@ -82,13 +82,15 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="233" >
+    <E key="player | $damage_projectile" value="236" >
     </E>
     <E key="player | $damage_slice" value="42" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="4" >
     </E>
     <E key="player_rng_items | $damage_projectile" value="20" >
+    </E>
+    <E key="rat | $damage_melee" value="1" >
     </E>
     <E key="shaman | $damage_projectile" value="1" >
     </E>
@@ -168,7 +170,7 @@
     </E>
     <E key="wizard_tiny" value="1" >
     </E>
-    <E key="zombie" value="15" >
+    <E key="zombie" value="17" >
     </E>
     <E key="zombie_water" value="33" >
     </E>

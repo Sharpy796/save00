@@ -1,4 +1,4 @@
-<Stats deaths="385" kills="34" player_kills="0" player_projectile_count="0" >
+<Stats deaths="395" kills="35" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="9" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="37" >
     </E>
-    <E key="NULL | $damage_fire" value="22" >
+    <E key="NULL | $damage_fire" value="24" >
     </E>
     <E key="NULL | $damage_physicshit" value="11" >
     </E>
@@ -66,7 +66,7 @@
     </E>
     <E key="player | $damage_melee" value="27" >
     </E>
-    <E key="player | $damage_projectile" value="110" >
+    <E key="player | $damage_projectile" value="116" >
     </E>
     <E key="player | $damage_rock_curse" value="17" >
     </E>
@@ -88,7 +88,7 @@
     </E>
     <E key="skullfly | $damage_fire" value="3" >
     </E>
-    <E key="skullrat | $damage_melee" value="1" >
+    <E key="skullrat | $damage_melee" value="2" >
     </E>
     <E key="slimeshooter_mega | $damage_melee" value="1" >
     </E>
@@ -104,7 +104,7 @@
     </E>
     <E key="worm | worm bite" value="1" >
     </E>
-    <E key="worm_skull | worm bite" value="2" >
+    <E key="worm_skull | worm bite" value="3" >
     </E>
     <E key="worm_tiny | worm bite" value="2" >
     </E>
@@ -120,7 +120,7 @@
     </E>
     <E key="miner_weak" value="1" >
     </E>
-    <E key="miniblob" value="1" >
+    <E key="miniblob" value="2" >
     </E>
     <E key="peasant" value="1" >
     </E>

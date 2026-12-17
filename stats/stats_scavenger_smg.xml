@@ -1,4 +1,4 @@
-<Stats deaths="1290" kills="195" player_kills="1" player_projectile_count="0" >
+<Stats deaths="1322" kills="198" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -6,9 +6,9 @@
     </E>
     <E key="NULL | $damage_drowning" value="29" >
     </E>
-    <E key="NULL | $damage_electricity" value="30" >
+    <E key="NULL | $damage_electricity" value="33" >
     </E>
-    <E key="NULL | $damage_explosion" value="149" >
+    <E key="NULL | $damage_explosion" value="152" >
     </E>
     <E key="NULL | $damage_fire" value="37" >
     </E>
@@ -16,7 +16,7 @@
     </E>
     <E key="NULL | $damage_physicshit" value="88" >
     </E>
-    <E key="NULL | $damage_projectile" value="3" >
+    <E key="NULL | $damage_projectile" value="4" >
     </E>
     <E key="NULL | $damage_radioactive" value="18" >
     </E>
@@ -32,9 +32,9 @@
     </E>
     <E key="NULL | damage from material: freezing liquid" value="2" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="54" >
+    <E key="NULL | damage from material: freezing vapour" value="56" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="1" >
+    <E key="NULL | damage from material: toxic gas" value="6" >
     </E>
     <E key="bigzombie | $damage_explosion" value="1" >
     </E>
@@ -50,7 +50,7 @@
     </E>
     <E key="devourer_magic | Taikuuden syöjä's bite" value="4" >
     </E>
-    <E key="drone_lasership | $damage_projectile" value="2" >
+    <E key="drone_lasership | $damage_projectile" value="3" >
     </E>
     <E key="electrolukki | $damage_electricity" value="1" >
     </E>
@@ -80,7 +80,7 @@
     </E>
     <E key="iceskull | $damage_explosion" value="4" >
     </E>
-    <E key="iceskull | $damage_ice" value="13" >
+    <E key="iceskull | $damage_ice" value="14" >
     </E>
     <E key="iceskull | $damage_melee" value="3" >
     </E>
@@ -108,7 +108,7 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="361" >
+    <E key="player | $damage_projectile" value="376" >
     </E>
     <E key="player | $damage_radioactive" value="3" >
     </E>
@@ -129,6 +129,8 @@
     <E key="player_rng_items | $damage_projectile" value="53" >
     </E>
     <E key="rat | $damage_melee" value="5" >
+    </E>
+    <E key="roboguard | $damage_explosion" value="1" >
     </E>
     <E key="scavenger_electrocuter2 | $damage_electricity" value="1" >
     </E>
@@ -200,7 +202,7 @@
     </E>
     <E key="pollen" value="9" >
     </E>
-    <E key="rat" value="148" >
+    <E key="rat" value="151" >
     </E>
     <E key="scavenger_civilian" value="1" >
     </E>
