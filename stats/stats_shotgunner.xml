@@ -1,4 +1,4 @@
-<Stats deaths="1043" kills="279" player_kills="3" player_projectile_count="0" >
+<Stats deaths="1063" kills="283" player_kills="3" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_drowning" value="28" >
     </E>
-    <E key="NULL | $damage_electricity" value="17" >
+    <E key="NULL | $damage_electricity" value="19" >
     </E>
     <E key="NULL | $damage_explosion" value="118" >
     </E>
@@ -30,13 +30,13 @@
     </E>
     <E key="NULL | damage from material: (Vanilla) toxic gas" value="1" >
     </E>
-    <E key="NULL | damage from material: acid" value="2" >
+    <E key="NULL | damage from material: acid" value="3" >
     </E>
     <E key="NULL | damage from material: freezing liquid" value="6" >
     </E>
     <E key="NULL | damage from material: freezing vapour" value="4" >
     </E>
-    <E key="NULL | damage from material: lava" value="11" >
+    <E key="NULL | damage from material: lava" value="12" >
     </E>
     <E key="NULL | damage from material: snow" value="1" >
     </E>
@@ -100,7 +100,7 @@
     </E>
     <E key="player | $damage_electricity" value="7" >
     </E>
-    <E key="player | $damage_explosion" value="48" >
+    <E key="player | $damage_explosion" value="50" >
     </E>
     <E key="player | $damage_fire" value="10" >
     </E>
@@ -110,11 +110,11 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="256" >
+    <E key="player | $damage_projectile" value="263" >
     </E>
     <E key="player | $damage_radioactive" value="3" >
     </E>
-    <E key="player | $damage_slice" value="70" >
+    <E key="player | $damage_slice" value="77" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="7" >
     </E>
@@ -172,7 +172,7 @@
   <kill_map>
     <E key="bat" value="3" >
     </E>
-    <E key="bigfirebug" value="1" >
+    <E key="bigfirebug" value="2" >
     </E>
     <E key="bubble_liquid" value="3" >
     </E>
@@ -204,7 +204,7 @@
     </E>
     <E key="potion_alchemist" value="1" >
     </E>
-    <E key="rat" value="191" >
+    <E key="rat" value="194" >
     </E>
     <E key="scavenger_heal" value="1" >
     </E>

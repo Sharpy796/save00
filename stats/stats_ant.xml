@@ -1,4 +1,4 @@
-<Stats deaths="136" kills="57" player_kills="0" player_projectile_count="0" >
+<Stats deaths="149" kills="68" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_drowning" value="10" >
     </E>
-    <E key="NULL | $damage_electricity" value="1" >
+    <E key="NULL | $damage_electricity" value="3" >
     </E>
     <E key="NULL | $damage_explosion" value="23" >
     </E>
@@ -42,11 +42,11 @@
     </E>
     <E key="player | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="24" >
+    <E key="player | $damage_projectile" value="31" >
     </E>
     <E key="player | $damage_rock_curse" value="12" >
     </E>
-    <E key="player | $damage_slice" value="11" >
+    <E key="player | $damage_slice" value="13" >
     </E>
     <E key="player | chop!" value="2" >
     </E>
@@ -60,15 +60,19 @@
     </E>
     <E key="slimeshooter | $damage_projectile" value="2" >
     </E>
+    <E key="wizard_tele | $damage_explosion" value="1" >
+    </E>
+    <E key="wizard_tele | $damage_projectile" value="1" >
+    </E>
   </death_map>
   <kill_map>
     <E key="acidshooter" value="1" >
     </E>
-    <E key="bat" value="1" >
+    <E key="bat" value="2" >
     </E>
     <E key="beanpodupine" value="2" >
     </E>
-    <E key="blob" value="3" >
+    <E key="blob" value="6" >
     </E>
     <E key="blob_mini" value="1" >
     </E>
@@ -78,11 +82,15 @@
     </E>
     <E key="fungus" value="1" >
     </E>
+    <E key="fungus_tiny" value="1" >
+    </E>
+    <E key="goblin_bomb" value="1" >
+    </E>
     <E key="hiisi_thief" value="1" >
     </E>
     <E key="miner" value="1" >
     </E>
-    <E key="miniblob" value="23" >
+    <E key="miniblob" value="28" >
     </E>
     <E key="rat" value="9" >
     </E>

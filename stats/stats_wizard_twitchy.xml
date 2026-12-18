@@ -1,4 +1,4 @@
-<Stats deaths="119" kills="10" player_kills="0" player_projectile_count="0" >
+<Stats deaths="129" kills="11" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="3" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="15" >
     </E>
-    <E key="NULL | $damage_fire" value="15" >
+    <E key="NULL | $damage_fire" value="16" >
     </E>
     <E key="NULL | $damage_physicshit" value="1" >
     </E>
@@ -18,7 +18,9 @@
     </E>
     <E key="boss_pit | $damage_projectile" value="1" >
     </E>
-    <E key="lukki_dark | $damage_curse" value="5" >
+    <E key="curser_effect | $damage_explosion" value="1" >
+    </E>
+    <E key="lukki_dark | $damage_curse" value="8" >
     </E>
     <E key="mimic_physics | $damage_projectile" value="1" >
     </E>
@@ -26,7 +28,7 @@
     </E>
     <E key="player | $damage_electricity" value="1" >
     </E>
-    <E key="player | $damage_explosion" value="6" >
+    <E key="player | $damage_explosion" value="7" >
     </E>
     <E key="player | $damage_fire" value="1" >
     </E>
@@ -34,7 +36,7 @@
     </E>
     <E key="player | $damage_melee" value="7" >
     </E>
-    <E key="player | $damage_projectile" value="43" >
+    <E key="player | $damage_projectile" value="47" >
     </E>
     <E key="player | $damage_rock_curse" value="3" >
     </E>
@@ -58,7 +60,7 @@
     </E>
     <E key="physics_torch_stand" value="1" >
     </E>
-    <E key="scorpion" value="7" >
+    <E key="scorpion" value="8" >
     </E>
   </kill_map>
 </Stats>

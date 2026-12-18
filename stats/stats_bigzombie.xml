@@ -1,4 +1,4 @@
-<Stats deaths="128" kills="42" player_kills="0" player_projectile_count="0" >
+<Stats deaths="135" kills="53" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
@@ -24,6 +24,8 @@
     </E>
     <E key="NULL | damage from material: toxic gas" value="1" >
     </E>
+    <E key="NULL | damage from material: toxic ice" value="1" >
+    </E>
     <E key="NULL | damage from material: toxic rock" value="1" >
     </E>
     <E key="blindgazer | $damage_projectile" value="1" >
@@ -44,7 +46,7 @@
     </E>
     <E key="player | $damage_melee" value="3" >
     </E>
-    <E key="player | $damage_projectile" value="33" >
+    <E key="player | $damage_projectile" value="37" >
     </E>
     <E key="player | $damage_rock_curse" value="3" >
     </E>
@@ -57,6 +59,10 @@
     <E key="scavenger_grenade | $damage_projectile" value="3" >
     </E>
     <E key="scavenger_leader | $damage_explosion" value="1" >
+    </E>
+    <E key="scavenger_leader | $damage_melee" value="1" >
+    </E>
+    <E key="scavenger_leader | $damage_projectile" value="1" >
     </E>
     <E key="scavenger_mine | $damage_melee" value="1" >
     </E>
@@ -80,15 +86,15 @@
     </E>
     <E key="drone_mini" value="1" >
     </E>
-    <E key="glue" value="12" >
+    <E key="glue" value="20" >
     </E>
-    <E key="miniblob" value="3" >
+    <E key="miniblob" value="5" >
     </E>
     <E key="plague_rats_rat" value="1" >
     </E>
     <E key="potion_aggressive" value="1" >
     </E>
-    <E key="scavenger_glue" value="4" >
+    <E key="scavenger_glue" value="5" >
     </E>
     <E key="scavenger_grenade" value="5" >
     </E>

@@ -1,16 +1,18 @@
-<Stats deaths="191" kills="43" player_kills="0" player_projectile_count="0" >
+<Stats deaths="319" kills="66" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="2" >
+    <E key="NULL | $damage_drowning" value="3" >
     </E>
-    <E key="NULL | $damage_electricity" value="14" >
+    <E key="NULL | $damage_electricity" value="19" >
     </E>
-    <E key="NULL | $damage_fire" value="11" >
+    <E key="NULL | $damage_explosion" value="17" >
+    </E>
+    <E key="NULL | $damage_fire" value="13" >
     </E>
     <E key="NULL | $damage_physicshit" value="9" >
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
-    <E key="NULL | $damage_water" value="3" >
+    <E key="NULL | $damage_water" value="4" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="2" >
     </E>
@@ -18,15 +20,21 @@
     </E>
     <E key="NULL | damage from material: Cursed rock" value="6" >
     </E>
-    <E key="NULL | damage from material: lava" value="13" >
+    <E key="NULL | damage from material: acid" value="1" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="8" >
+    <E key="NULL | damage from material: lava" value="14" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="10" >
     </E>
     <E key="NULL | damage from material: toxic rock" value="1" >
     </E>
     <E key="black_hole_big | " value="1" >
     </E>
+    <E key="blob | $damage_melee" value="2" >
+    </E>
     <E key="corrupt_alchemist | $damage_explosion" value="1" >
+    </E>
+    <E key="curser_effect | $damage_explosion" value="1" >
     </E>
     <E key="devourer_magic | Taikuuden syöjä's bite" value="2" >
     </E>
@@ -36,23 +44,25 @@
     </E>
     <E key="firemage | $damage_explosion" value="1" >
     </E>
+    <E key="hardmod_mummy | $damage_holy" value="1" >
+    </E>
     <E key="ice_ball_ray_enemy | $damage_explosion" value="1" >
     </E>
-    <E key="lukki_dark | $damage_curse" value="2" >
+    <E key="lukki_dark | $damage_curse" value="6" >
     </E>
     <E key="plague_rats_rat | $damage_melee" value="2" >
     </E>
     <E key="player | $damage_electricity" value="5" >
     </E>
-    <E key="player | $damage_explosion" value="3" >
+    <E key="player | $damage_explosion" value="9" >
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
     <E key="player | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="73" >
+    <E key="player | $damage_projectile" value="144" >
     </E>
-    <E key="player | $damage_slice" value="5" >
+    <E key="player | $damage_slice" value="18" >
     </E>
     <E key="scavenger_gas | $damage_projectile" value="1" >
     </E>
@@ -82,6 +92,8 @@
     </E>
     <E key="enchanted_duck" value="1" >
     </E>
+    <E key="fungus_tiny" value="2" >
+    </E>
     <E key="larva_crawler" value="1" >
     </E>
     <E key="locust_swarm" value="6" >
@@ -90,13 +102,13 @@
     </E>
     <E key="longleg" value="1" >
     </E>
-    <E key="miniblob" value="3" >
+    <E key="miniblob" value="21" >
     </E>
     <E key="nautilus" value="1" >
     </E>
     <E key="poring_magic" value="1" >
     </E>
-    <E key="scorpion" value="12" >
+    <E key="scorpion" value="14" >
     </E>
     <E key="skullrat" value="1" >
     </E>
@@ -107,6 +119,8 @@
     <E key="wizard_dark" value="1" >
     </E>
     <E key="wizard_manaeater" value="1" >
+    </E>
+    <E key="wizard_swapper" value="1" >
     </E>
     <E key="wraith_returner_apotheosis" value="2" >
     </E>

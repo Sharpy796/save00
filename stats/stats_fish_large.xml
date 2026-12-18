@@ -1,4 +1,4 @@
-<Stats deaths="158" kills="0" player_kills="0" player_projectile_count="0" >
+<Stats deaths="159" kills="0" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="11" >
     </E>
@@ -7,6 +7,8 @@
     <E key="alligator_temple | Alligator Bite" value="1" >
     </E>
     <E key="angler | worm bite" value="11" >
+    </E>
+    <E key="blob | $damage_melee" value="1" >
     </E>
     <E key="eel | worm bite" value="48" >
     </E>

@@ -1,26 +1,28 @@
-<Stats deaths="1372" kills="145" player_kills="0" player_projectile_count="0" >
+<Stats deaths="1516" kills="171" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="1" >
     </E>
     <E key="NULL | $damage_drowning" value="17" >
     </E>
-    <E key="NULL | $damage_electricity" value="89" >
+    <E key="NULL | $damage_electricity" value="103" >
     </E>
-    <E key="NULL | $damage_explosion" value="283" >
+    <E key="NULL | $damage_explosion" value="337" >
     </E>
     <E key="NULL | $damage_fire" value="1" >
     </E>
     <E key="NULL | $damage_holy" value="1" >
     </E>
-    <E key="NULL | $damage_physicshit" value="56" >
+    <E key="NULL | $damage_melee" value="1" >
     </E>
-    <E key="NULL | $damage_projectile" value="9" >
+    <E key="NULL | $damage_physicshit" value="58" >
     </E>
-    <E key="NULL | $damage_water" value="1" >
+    <E key="NULL | $damage_projectile" value="13" >
+    </E>
+    <E key="NULL | $damage_water" value="3" >
     </E>
     <E key="NULL | $perkname_graham_zaptap" value="1" >
     </E>
-    <E key="ant | $damage_melee" value="3" >
+    <E key="ant | $damage_melee" value="6" >
     </E>
     <E key="bigzombie | $damage_melee" value="1" >
     </E>
@@ -40,13 +42,17 @@
     </E>
     <E key="frog_big | $damage_melee" value="1" >
     </E>
-    <E key="fungus_giga | $damage_projectile" value="4" >
+    <E key="fungus_giga | $damage_melee" value="1" >
+    </E>
+    <E key="fungus_giga | $damage_projectile" value="5" >
     </E>
     <E key="fungus_tiny | $damage_melee" value="3" >
     </E>
     <E key="lukki_fungus | hit" value="67" >
     </E>
-    <E key="miniblob | $damage_melee" value="2" >
+    <E key="miniblob | $damage_holy" value="1" >
+    </E>
+    <E key="miniblob | $damage_melee" value="4" >
     </E>
     <E key="physics_die | $damage_electricity" value="1" >
     </E>
@@ -58,7 +64,7 @@
     </E>
     <E key="player | $damage_electricity" value="7" >
     </E>
-    <E key="player | $damage_explosion" value="55" >
+    <E key="player | $damage_explosion" value="59" >
     </E>
     <E key="player | $damage_fire" value="3" >
     </E>
@@ -66,11 +72,11 @@
     </E>
     <E key="player | $damage_melee" value="57" >
     </E>
-    <E key="player | $damage_projectile" value="372" >
+    <E key="player | $damage_projectile" value="416" >
     </E>
     <E key="player | $damage_rock_curse" value="102" >
     </E>
-    <E key="player | $damage_slice" value="49" >
+    <E key="player | $damage_slice" value="58" >
     </E>
     <E key="player | bzzt!" value="4" >
     </E>
@@ -108,11 +114,15 @@
     </E>
     <E key="turret_left | $damage_projectile" value="1" >
     </E>
+    <E key="turret_right | $damage_projectile" value="1" >
+    </E>
     <E key="wand_ghost_charmed | $damage_projectile" value="8" >
     </E>
     <E key="watermage | $damage_melee" value="1" >
     </E>
     <E key="wizard_swapper | $damage_explosion" value="3" >
+    </E>
+    <E key="wizard_tele | $damage_explosion" value="1" >
     </E>
     <E key="worm | worm bite" value="1" >
     </E>
@@ -130,17 +140,19 @@
     </E>
     <E key="fish" value="4" >
     </E>
-    <E key="fungus_tiny" value="9" >
+    <E key="fish_large" value="1" >
+    </E>
+    <E key="fungus_tiny" value="10" >
     </E>
     <E key="hiisi_thief" value="1" >
     </E>
     <E key="longleg" value="6" >
     </E>
-    <E key="miniblob" value="32" >
+    <E key="miniblob" value="35" >
     </E>
     <E key="poisonmushroom" value="1" >
     </E>
-    <E key="rat" value="38" >
+    <E key="rat" value="47" >
     </E>
     <E key="scavenger_grenade" value="1" >
     </E>
@@ -148,17 +160,21 @@
     </E>
     <E key="scorpion_watchtower" value="1" >
     </E>
-    <E key="sheep" value="6" >
+    <E key="sheep" value="7" >
+    </E>
+    <E key="skullrat" value="2" >
     </E>
     <E key="slimeshooter" value="1" >
+    </E>
+    <E key="slimeshooter_nontoxic" value="1" >
     </E>
     <E key="sporeling_tiny" value="1" >
     </E>
     <E key="wizard_dark" value="3" >
     </E>
-    <E key="wizard_swapper" value="2" >
+    <E key="wizard_swapper" value="3" >
     </E>
-    <E key="zombie" value="12" >
+    <E key="zombie" value="19" >
     </E>
   </kill_map>
 </Stats>

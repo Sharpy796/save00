@@ -1,12 +1,12 @@
-<Stats deaths="78" kills="19" player_kills="0" player_projectile_count="0" >
+<Stats deaths="102" kills="20" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_explosion" value="4" >
+    <E key="NULL | $damage_explosion" value="5" >
     </E>
     <E key="NULL | $damage_physicshit" value="3" >
     </E>
     <E key="NULL | damage from material: (Vanilla) lava" value="2" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="1" >
+    <E key="NULL | damage from material: freezing vapour" value="2" >
     </E>
     <E key="NULL | damage from material: lava" value="1" >
     </E>
@@ -16,15 +16,17 @@
     </E>
     <E key="locust_swarm | Locust bite" value="1" >
     </E>
+    <E key="lukki_dark | $damage_curse" value="1" >
+    </E>
     <E key="player | $damage_electricity" value="5" >
     </E>
-    <E key="player | $damage_explosion" value="3" >
+    <E key="player | $damage_explosion" value="4" >
     </E>
     <E key="player | $damage_melee" value="4" >
     </E>
-    <E key="player | $damage_projectile" value="41" >
+    <E key="player | $damage_projectile" value="56" >
     </E>
-    <E key="player | $damage_slice" value="7" >
+    <E key="player | $damage_slice" value="12" >
     </E>
     <E key="worm | worm bite" value="1" >
     </E>
@@ -57,6 +59,8 @@
     <E key="slimeshooter" value="1" >
     </E>
     <E key="spider_crawler" value="1" >
+    </E>
+    <E key="tentacler_small" value="1" >
     </E>
     <E key="toilet_paper" value="1" >
     </E>

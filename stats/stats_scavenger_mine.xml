@@ -1,10 +1,12 @@
-<Stats deaths="120" kills="4" player_kills="0" player_projectile_count="0" >
+<Stats deaths="131" kills="5" player_kills="0" player_projectile_count="0" >
   <death_map>
+    <E key="NULL | $damage_drowning" value="1" >
+    </E>
     <E key="NULL | $damage_electricity" value="5" >
     </E>
     <E key="NULL | $damage_explosion" value="9" >
     </E>
-    <E key="NULL | $damage_fire" value="26" >
+    <E key="NULL | $damage_fire" value="27" >
     </E>
     <E key="NULL | $damage_physicshit" value="9" >
     </E>
@@ -42,11 +44,11 @@
     </E>
     <E key="player | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="28" >
+    <E key="player | $damage_projectile" value="36" >
     </E>
     <E key="player | $damage_radioactive" value="1" >
     </E>
-    <E key="player | $damage_slice" value="2" >
+    <E key="player | $damage_slice" value="3" >
     </E>
     <E key="worm | worm bite" value="2" >
     </E>
@@ -61,6 +63,8 @@
     <E key="mine_scavenger" value="1" >
     </E>
     <E key="miner_alcohol" value="1" >
+    </E>
+    <E key="zombie" value="1" >
     </E>
   </kill_map>
 </Stats>

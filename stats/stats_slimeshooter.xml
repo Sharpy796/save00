@@ -1,4 +1,4 @@
-<Stats deaths="602" kills="197" player_kills="3" player_projectile_count="0" >
+<Stats deaths="612" kills="197" player_kills="3" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -8,7 +8,7 @@
     </E>
     <E key="NULL | $damage_electricity" value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="188" >
+    <E key="NULL | $damage_explosion" value="189" >
     </E>
     <E key="NULL | $damage_fire" value="15" >
     </E>
@@ -44,6 +44,8 @@
     </E>
     <E key="fireworkman | $damage_projectile" value="3" >
     </E>
+    <E key="fungus_giga | $damage_projectile" value="1" >
+    </E>
     <E key="goblin_bomb | $damage_melee" value="1" >
     </E>
     <E key="iceskull | $damage_explosion" value="1" >
@@ -74,11 +76,11 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="123" >
+    <E key="player | $damage_projectile" value="125" >
     </E>
     <E key="player | $damage_rock_curse" value="10" >
     </E>
-    <E key="player | $damage_slice" value="34" >
+    <E key="player | $damage_slice" value="39" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="3" >
     </E>
@@ -126,7 +128,7 @@
     </E>
     <E key="wizard_tele | $damage_projectile" value="1" >
     </E>
-    <E key="worm | worm bite" value="1" >
+    <E key="worm | worm bite" value="2" >
     </E>
     <E key="worm_big | worm bite" value="4" >
     </E>

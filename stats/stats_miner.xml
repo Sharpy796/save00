@@ -1,4 +1,4 @@
-<Stats deaths="601" kills="120" player_kills="0" player_projectile_count="0" >
+<Stats deaths="622" kills="129" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="7" >
     </E>
@@ -8,7 +8,7 @@
     </E>
     <E key="NULL | $damage_explosion" value="34" >
     </E>
-    <E key="NULL | $damage_fire" value="64" >
+    <E key="NULL | $damage_fire" value="65" >
     </E>
     <E key="NULL | $damage_physicshit" value="56" >
     </E>
@@ -16,7 +16,9 @@
     </E>
     <E key="NULL | $damage_projectile" value="1" >
     </E>
-    <E key="NULL | $damage_radioactive" value="63" >
+    <E key="NULL | $damage_radioactive" value="66" >
+    </E>
+    <E key="NULL | $damage_water" value="1" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="5" >
     </E>
@@ -58,11 +60,13 @@
     </E>
     <E key="hardmod_mummy | $damage_melee" value="1" >
     </E>
+    <E key="maggot | $damage_explosion" value="1" >
+    </E>
     <E key="mimic_explosive_box | $damage_melee" value="1" >
     </E>
     <E key="miner | $damage_explosion" value="8" >
     </E>
-    <E key="miner | $damage_melee" value="2" >
+    <E key="miner | $damage_melee" value="3" >
     </E>
     <E key="mudman_friendly | $damage_projectile" value="1" >
     </E>
@@ -86,11 +90,11 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="126" >
+    <E key="player | $damage_projectile" value="139" >
     </E>
     <E key="player | $damage_rock_curse" value="2" >
     </E>
-    <E key="player | $damage_slice" value="41" >
+    <E key="player | $damage_slice" value="42" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="4" >
     </E>
@@ -126,7 +130,7 @@
     </E>
     <E key="goblin_bomb" value="3" >
     </E>
-    <E key="miner" value="10" >
+    <E key="miner" value="11" >
     </E>
     <E key="miner_weak" value="1" >
     </E>
@@ -156,7 +160,7 @@
     </E>
     <E key="wizard_dark" value="1" >
     </E>
-    <E key="zombie" value="16" >
+    <E key="zombie" value="24" >
     </E>
   </kill_map>
 </Stats>

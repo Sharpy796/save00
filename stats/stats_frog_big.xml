@@ -1,14 +1,16 @@
-<Stats deaths="114" kills="32" player_kills="0" player_projectile_count="0" >
+<Stats deaths="138" kills="33" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="3" >
+    <E key="NULL | $damage_drowning" value="4" >
     </E>
-    <E key="NULL | $damage_explosion" value="44" >
+    <E key="NULL | $damage_explosion" value="49" >
     </E>
-    <E key="NULL | $damage_fire" value="1" >
+    <E key="NULL | $damage_fire" value="4" >
     </E>
     <E key="NULL | $damage_physicshit" value="1" >
     </E>
     <E key="NULL | damage from material: (Vanilla) acid" value="2" >
+    </E>
+    <E key="NULL | damage from material: Poison" value="1" >
     </E>
     <E key="NULL | damage from material: acid" value="1" >
     </E>
@@ -32,6 +34,8 @@
     </E>
     <E key="miniblob | $damage_melee" value="1" >
     </E>
+    <E key="missilecrab | $damage_explosion" value="1" >
+    </E>
     <E key="player | " value="1" >
     </E>
     <E key="player | $damage_drill" value="1" >
@@ -42,7 +46,7 @@
     </E>
     <E key="player | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="18" >
+    <E key="player | $damage_projectile" value="31" >
     </E>
     <E key="player | $damage_rock_curse" value="7" >
     </E>
@@ -74,7 +78,7 @@
     </E>
     <E key="lukki_longleg" value="1" >
     </E>
-    <E key="miniblob" value="3" >
+    <E key="miniblob" value="4" >
     </E>
     <E key="rat" value="6" >
     </E>

@@ -1,4 +1,4 @@
-<Stats deaths="2816" kills="0" player_kills="0" player_projectile_count="0" >
+<Stats deaths="2824" kills="0" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="2" >
     </E>
@@ -40,6 +40,8 @@
     </E>
     <E key="eel | worm bite" value="61" >
     </E>
+    <E key="firemage | $damage_melee" value="1" >
+    </E>
     <E key="fish_angler | chomp!" value="63" >
     </E>
     <E key="fish_giga | $animal_fish_giga" value="4" >
@@ -52,7 +54,7 @@
     </E>
     <E key="invisiman | $damage_slice" value="1" >
     </E>
-    <E key="miniblob | $damage_melee" value="11" >
+    <E key="miniblob | $damage_melee" value="12" >
     </E>
     <E key="necromancer_shop | $damage_explosion" value="65" >
     </E>
@@ -86,7 +88,7 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="236" >
+    <E key="player | $damage_projectile" value="242" >
     </E>
     <E key="player | $damage_radioactive" value="17" >
     </E>

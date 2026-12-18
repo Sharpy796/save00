@@ -1,4 +1,4 @@
-<Stats deaths="38" kills="57" player_kills="0" player_projectile_count="0" >
+<Stats deaths="38" kills="58" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_physicshit" value="1" >
     </E>
@@ -21,6 +21,8 @@
     <E key="fish" value="30" >
     </E>
     <E key="larva_crawler" value="2" >
+    </E>
+    <E key="longleg" value="1" >
     </E>
     <E key="swarm_fly" value="22" >
     </E>

@@ -221,6 +221,10 @@
   </Mod>
   <Mod enabled="0" name="witch_notebook" settings_fold_open="0" workshop_item_id="3813350195" >
   </Mod>
-  <Mod enabled="1" name="noita.hardmod" settings_fold_open="0" workshop_item_id="3836667505" >
+  <Mod enabled="1" name="noita.hardmod" settings_fold_open="1" workshop_item_id="3836667505" >
+  </Mod>
+  <Mod enabled="0" name="StandaloneTwitchChat" settings_fold_open="0" workshop_item_id="0" >
+  </Mod>
+  <Mod enabled="0" name="twitchcommentslive" settings_fold_open="0" workshop_item_id="3606516759" >
   </Mod>
 </Mods>

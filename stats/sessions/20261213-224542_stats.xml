@@ -1,5 +1,5 @@
 <Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
-  <stats biomes_visited_with_wands="14" damage_taken="59.6838" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="364" gold="7851" gold_all="22019" gold_infinite="0" healed="0.2" heart_containers="0" hp="100" items="89" kicks="220" killed_by="" killed_by_extra="" places_visited="14" playtime="11260.2" playtime_str="3:07:40" projectiles_shot="17550" streaks="0" teleports="4" wands_edited="22" world_seed="1744219573" >
+  <stats biomes_visited_with_wands="32" damage_taken="277.96" dead="1" death_count="0" death_pos.x="-14099.7" death_pos.y="-4871.1" enemies_killed="2000" gold="57395" gold_all="99280" gold_infinite="0" healed="15.2" heart_containers="0" hp="100" items="264" kicks="330" killed_by=" | electricity" killed_by_extra="" places_visited="32" playtime="24491.5" playtime_str="6:48:11" projectiles_shot="56412" streaks="0" teleports="14" wands_edited="54" world_seed="1744219573" >
   </stats>
   <biome_baseline biomes_visited_with_wands="8" damage_taken="25.903" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="223" gold="816" gold_all="2779" gold_infinite="0" healed="0.2" heart_containers="0" hp="100" items="54" kicks="117" killed_by="" killed_by_extra="" places_visited="8" playtime="6297.88" playtime_str="1:44:57" projectiles_shot="3671" streaks="0" teleports="1" wands_edited="14" world_seed="1744219573" >
   </biome_baseline>
@@ -8,21 +8,43 @@
   <biomes_visited>
     <E key="$biome_boss_arena" value="1" >
     </E>
+    <E key="$biome_clouds" value="1" >
+    </E>
     <E key="$biome_coalmine_alt" value="1" >
     </E>
     <E key="$biome_crypt" value="1" >
     </E>
+    <E key="$biome_darkness" value="1" >
+    </E>
     <E key="$biome_desert" value="1" >
+    </E>
+    <E key="$biome_dragoncave" value="1" >
     </E>
     <E key="$biome_excavationsite" value="1" >
     </E>
     <E key="$biome_fun" value="1" >
     </E>
+    <E key="$biome_fungicave" value="1" >
+    </E>
+    <E key="$biome_ghost_secret" value="1" >
+    </E>
     <E key="$biome_holymountain" value="1" >
+    </E>
+    <E key="$biome_lake" value="1" >
+    </E>
+    <E key="$biome_liquidcave" value="1" >
     </E>
     <E key="$biome_orbroom" value="1" >
     </E>
+    <E key="$biome_pyramid" value="1" >
+    </E>
     <E key="$biome_rainforest" value="1" >
+    </E>
+    <E key="$biome_rainforest_dark" value="1" >
+    </E>
+    <E key="$biome_sandcave" value="1" >
+    </E>
+    <E key="$biome_secret_lab" value="1" >
     </E>
     <E key="$biome_snowcastle" value="1" >
     </E>
@@ -30,9 +52,23 @@
     </E>
     <E key="$biome_vault" value="1" >
     </E>
+    <E key="$biome_vault_frozen" value="1" >
+    </E>
+    <E key="$biome_wandcave" value="1" >
+    </E>
+    <E key="$biome_watchtower" value="1" >
+    </E>
+    <E key="$biome_water" value="1" >
+    </E>
+    <E key="$biome_winter" value="1" >
+    </E>
+    <E key="$biome_winter_caves" value="1" >
+    </E>
     <E key="$biome_wizardcave" value="1" >
     </E>
     <E key="$hardmod_biomename_infested_mines" value="1" >
+    </E>
+    <E key="???" value="1" >
     </E>
   </biomes_visited>
 </Stats>

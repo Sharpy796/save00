@@ -1,4 +1,4 @@
-<Stats deaths="721" kills="382" player_kills="0" player_projectile_count="0" >
+<Stats deaths="724" kills="383" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -40,7 +40,7 @@
     </E>
     <E key="NULL | damage from material: poison gas" value="1" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="1" >
+    <E key="NULL | damage from material: toxic gas" value="2" >
     </E>
     <E key="NULL | damage from material: toxic rock" value="7" >
     </E>
@@ -82,7 +82,7 @@
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="236" >
+    <E key="player | $damage_projectile" value="238" >
     </E>
     <E key="player | $damage_slice" value="42" >
     </E>
@@ -124,7 +124,7 @@
     </E>
     <E key="fireskull" value="1" >
     </E>
-    <E key="frog" value="2" >
+    <E key="frog" value="3" >
     </E>
     <E key="giantshooter_weak" value="1" >
     </E>

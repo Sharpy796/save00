@@ -1,10 +1,10 @@
-<Stats deaths="395" kills="35" player_kills="0" player_projectile_count="0" >
+<Stats deaths="418" kills="37" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="9" >
+    <E key="NULL | $damage_drowning" value="11" >
     </E>
-    <E key="NULL | $damage_electricity" value="14" >
+    <E key="NULL | $damage_electricity" value="15" >
     </E>
-    <E key="NULL | $damage_explosion" value="37" >
+    <E key="NULL | $damage_explosion" value="39" >
     </E>
     <E key="NULL | $damage_fire" value="24" >
     </E>
@@ -18,7 +18,9 @@
     </E>
     <E key="NULL | damage from material: (Vanilla) lava" value="4" >
     </E>
-    <E key="NULL | damage from material: freezing vapour" value="1" >
+    <E key="NULL | damage from material: freezing liquid" value="1" >
+    </E>
+    <E key="NULL | damage from material: freezing vapour" value="2" >
     </E>
     <E key="NULL | damage from material: lava" value="3" >
     </E>
@@ -66,11 +68,11 @@
     </E>
     <E key="player | $damage_melee" value="27" >
     </E>
-    <E key="player | $damage_projectile" value="116" >
+    <E key="player | $damage_projectile" value="129" >
     </E>
     <E key="player | $damage_rock_curse" value="17" >
     </E>
-    <E key="player | $damage_slice" value="14" >
+    <E key="player | $damage_slice" value="16" >
     </E>
     <E key="player | $perkname_graham_zaptap" value="2" >
     </E>
@@ -80,7 +82,7 @@
     </E>
     <E key="player_rng_items | $damage_projectile" value="12" >
     </E>
-    <E key="rat | $damage_melee" value="1" >
+    <E key="rat | $damage_melee" value="2" >
     </E>
     <E key="scavenger_laser | $damage_projectile" value="1" >
     </E>
@@ -126,7 +128,7 @@
     </E>
     <E key="rat" value="8" >
     </E>
-    <E key="scorpion" value="14" >
+    <E key="scorpion" value="16" >
     </E>
     <E key="sheep" value="2" >
     </E>

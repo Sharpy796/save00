@@ -1,18 +1,20 @@
-<Stats deaths="834" kills="83" player_kills="0" player_projectile_count="0" >
+<Stats deaths="883" kills="83" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="8" >
     </E>
-    <E key="NULL | $damage_drowning" value="81" >
+    <E key="NULL | $damage_drowning" value="82" >
     </E>
-    <E key="NULL | $damage_electricity" value="13" >
+    <E key="NULL | $damage_electricity" value="15" >
     </E>
-    <E key="NULL | $damage_explosion" value="85" >
+    <E key="NULL | $damage_explosion" value="92" >
     </E>
     <E key="NULL | $damage_fire" value="25" >
     </E>
     <E key="NULL | $damage_melee" value="5" >
     </E>
     <E key="NULL | $damage_physicshit" value="18" >
+    </E>
+    <E key="NULL | $damage_water" value="3" >
     </E>
     <E key="NULL | damage from material: (Hydroxide) Hydroxide" value="1" >
     </E>
@@ -24,13 +26,17 @@
     </E>
     <E key="NULL | damage from material: (Vanilla) lava" value="7" >
     </E>
+    <E key="NULL | damage from material: Water" value="1" >
+    </E>
     <E key="NULL | damage from material: acid" value="11" >
     </E>
     <E key="NULL | damage from material: freezing vapour" value="1" >
     </E>
     <E key="NULL | damage from material: lava" value="10" >
     </E>
-    <E key="NULL | damage from material: toxic rock" value="12" >
+    <E key="NULL | damage from material: toxic gas" value="2" >
+    </E>
+    <E key="NULL | damage from material: toxic rock" value="13" >
     </E>
     <E key="acidshooter | $damage_projectile" value="1" >
     </E>
@@ -46,9 +52,11 @@
     </E>
     <E key="black_hole_giga | " value="1" >
     </E>
-    <E key="blob | $damage_melee" value="12" >
+    <E key="blob | $damage_melee" value="19" >
     </E>
     <E key="bluemancer | $damage_projectile" value="2" >
+    </E>
+    <E key="boss_alchemist | $damage_projectile" value="1" >
     </E>
     <E key="boss_dragon | worm bite" value="1" >
     </E>
@@ -88,15 +96,15 @@
     </E>
     <E key="mimic_explosive_box | $damage_melee" value="1" >
     </E>
-    <E key="miner | $damage_explosion" value="12" >
+    <E key="miner | $damage_explosion" value="17" >
     </E>
-    <E key="miner | $damage_melee" value="4" >
+    <E key="miner | $damage_melee" value="7" >
     </E>
     <E key="miner_weak | $damage_explosion" value="10" >
     </E>
     <E key="miner_weak | $damage_melee" value="7" >
     </E>
-    <E key="miniblob | $damage_melee" value="7" >
+    <E key="miniblob | $damage_melee" value="8" >
     </E>
     <E key="mist_slime | $damage_plasmabeam" value="1" >
     </E>
@@ -116,13 +124,13 @@
     </E>
     <E key="player | $damage_melee" value="5" >
     </E>
-    <E key="player | $damage_projectile" value="99" >
+    <E key="player | $damage_projectile" value="110" >
     </E>
     <E key="player | $damage_radioactive" value="4" >
     </E>
     <E key="player | $damage_rock_curse" value="4" >
     </E>
-    <E key="player | $damage_slice" value="15" >
+    <E key="player | $damage_slice" value="16" >
     </E>
     <E key="player | $perkname_graham_zaptap" value="1" >
     </E>
@@ -156,9 +164,13 @@
     </E>
     <E key="scavenger_laser | $damage_projectile" value="1" >
     </E>
+    <E key="scavenger_mine | $damage_melee" value="1" >
+    </E>
     <E key="scavenger_poison | $damage_projectile" value="1" >
     </E>
     <E key="scavenger_smg | $damage_explosion" value="1" >
+    </E>
+    <E key="scavenger_smg | $damage_melee" value="1" >
     </E>
     <E key="scavenger_smg | $damage_projectile" value="1" >
     </E>
@@ -167,6 +179,8 @@
     <E key="shotgunner | $damage_melee" value="1" >
     </E>
     <E key="shotgunner | $damage_projectile" value="22" >
+    </E>
+    <E key="shotgunner_hell | $damage_projectile" value="1" >
     </E>
     <E key="shotgunner_weak | $damage_projectile" value="1" >
     </E>

@@ -1,14 +1,14 @@
-<Stats deaths="44" kills="9" player_kills="0" player_projectile_count="0" >
+<Stats deaths="52" kills="9" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="2" >
     </E>
-    <E key="NULL | $damage_explosion" value="10" >
+    <E key="NULL | $damage_explosion" value="15" >
     </E>
     <E key="NULL | damage from material: (Vanilla) freezing vapour" value="1" >
     </E>
     <E key="NULL | damage from material: lava" value="3" >
     </E>
-    <E key="NULL | physics body damaged" value="2" >
+    <E key="NULL | physics body damaged" value="5" >
     </E>
     <E key="boss_centipede | $damage_holy" value="2" >
     </E>

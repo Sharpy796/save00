@@ -1,10 +1,10 @@
-<Stats deaths="135" kills="70" player_kills="1" player_projectile_count="0" >
+<Stats deaths="148" kills="75" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="4" >
     </E>
     <E key="NULL | $damage_explosion" value="16" >
     </E>
-    <E key="NULL | $damage_physicshit" value="12" >
+    <E key="NULL | $damage_physicshit" value="13" >
     </E>
     <E key="NULL | $damage_radioactive" value="6" >
     </E>
@@ -30,7 +30,7 @@
     </E>
     <E key="player | $damage_melee" value="9" >
     </E>
-    <E key="player | $damage_projectile" value="52" >
+    <E key="player | $damage_projectile" value="64" >
     </E>
     <E key="player | $damage_slice" value="4" >
     </E>
@@ -50,13 +50,15 @@
   <kill_map>
     <E key="acidshooter" value="1" >
     </E>
-    <E key="bigzombie" value="1" >
+    <E key="bigzombie" value="3" >
     </E>
     <E key="bigzombiehead" value="2" >
     </E>
     <E key="bigzombietorso" value="3" >
     </E>
     <E key="fish" value="13" >
+    </E>
+    <E key="glitter_bomb" value="1" >
     </E>
     <E key="glue" value="9" >
     </E>
@@ -70,13 +72,13 @@
     </E>
     <E key="rat" value="13" >
     </E>
-    <E key="scavenger_grenade" value="6" >
+    <E key="scavenger_grenade" value="7" >
     </E>
     <E key="scavenger_heal" value="1" >
     </E>
     <E key="scavenger_leader" value="1" >
     </E>
-    <E key="scorpion" value="1" >
+    <E key="scorpion" value="2" >
     </E>
     <E key="shotgunner" value="1" >
     </E>

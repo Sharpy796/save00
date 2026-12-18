@@ -1,4 +1,4 @@
-<Stats deaths="489" kills="323" player_kills="0" player_projectile_count="0" >
+<Stats deaths="498" kills="327" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -6,9 +6,9 @@
     </E>
     <E key="NULL | $damage_drowning" value="7" >
     </E>
-    <E key="NULL | $damage_electricity" value="13" >
+    <E key="NULL | $damage_electricity" value="14" >
     </E>
-    <E key="NULL | $damage_explosion" value="63" >
+    <E key="NULL | $damage_explosion" value="65" >
     </E>
     <E key="NULL | $damage_fire" value="22" >
     </E>
@@ -16,7 +16,7 @@
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
-    <E key="NULL | $damage_radioactive" value="32" >
+    <E key="NULL | $damage_radioactive" value="33" >
     </E>
     <E key="NULL | $damage_water" value="1" >
     </E>
@@ -37,6 +37,8 @@
     <E key="NULL | damage from material: freezing vapour" value="5" >
     </E>
     <E key="NULL | damage from material: lava" value="1" >
+    </E>
+    <E key="NULL | damage from material: toxic gas" value="1" >
     </E>
     <E key="bigzombie | $damage_melee" value="1" >
     </E>
@@ -82,7 +84,7 @@
     </E>
     <E key="player | $damage_melee" value="10" >
     </E>
-    <E key="player | $damage_projectile" value="132" >
+    <E key="player | $damage_projectile" value="135" >
     </E>
     <E key="player | $damage_rock_curse" value="1" >
     </E>
@@ -91,6 +93,8 @@
     <E key="player_rng_items | $damage_explosion" value="1" >
     </E>
     <E key="player_rng_items | $damage_projectile" value="15" >
+    </E>
+    <E key="roboguard | $damage_projectile" value="1" >
     </E>
     <E key="slicing_blade | chop!" value="1" >
     </E>
@@ -142,6 +146,8 @@
     </E>
     <E key="mimic_explosive_box" value="1" >
     </E>
+    <E key="mine" value="2" >
+    </E>
     <E key="miner" value="1" >
     </E>
     <E key="miniblob" value="19" >
@@ -150,7 +156,7 @@
     </E>
     <E key="pollen" value="37" >
     </E>
-    <E key="rat" value="146" >
+    <E key="rat" value="147" >
     </E>
     <E key="scavenger_civilian" value="1" >
     </E>
@@ -169,6 +175,8 @@
     <E key="thundermage" value="1" >
     </E>
     <E key="thunderskull" value="3" >
+    </E>
+    <E key="wizard_swapper" value="1" >
     </E>
     <E key="zombie" value="1" >
     </E>

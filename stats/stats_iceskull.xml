@@ -1,4 +1,4 @@
-<Stats deaths="517" kills="505" player_kills="0" player_projectile_count="0" >
+<Stats deaths="535" kills="515" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -6,15 +6,17 @@
     </E>
     <E key="NULL | $damage_drowning" value="4" >
     </E>
-    <E key="NULL | $damage_electricity" value="8" >
+    <E key="NULL | $damage_electricity" value="9" >
     </E>
-    <E key="NULL | $damage_explosion" value="46" >
+    <E key="NULL | $damage_explosion" value="47" >
     </E>
-    <E key="NULL | $damage_physicshit" value="18" >
+    <E key="NULL | $damage_physicshit" value="19" >
     </E>
     <E key="NULL | damage from material: (Vanilla) lava" value="2" >
     </E>
     <E key="assassin | $damage_melee" value="1" >
+    </E>
+    <E key="boss_ghost | $damage_plasmabeam" value="1" >
     </E>
     <E key="curse_strong | $damage_hitfx_curse" value="10" >
     </E>
@@ -56,7 +58,7 @@
     </E>
     <E key="player | $damage_melee" value="10" >
     </E>
-    <E key="player | $damage_projectile" value="126" >
+    <E key="player | $damage_projectile" value="137" >
     </E>
     <E key="player | $damage_rock_curse" value="31" >
     </E>
@@ -72,7 +74,7 @@
     </E>
     <E key="scavenger_grenade | $damage_melee" value="1" >
     </E>
-    <E key="scavenger_grenade | $damage_projectile" value="8" >
+    <E key="scavenger_grenade | $damage_projectile" value="10" >
     </E>
     <E key="scavenger_leader | $damage_projectile" value="4" >
     </E>
@@ -100,7 +102,7 @@
     </E>
     <E key="thundermage | $damage_explosion" value="1" >
     </E>
-    <E key="worm_big | worm bite" value="5" >
+    <E key="worm_big | worm bite" value="6" >
     </E>
     <E key="worm_esoteric | Divine Light" value="1" >
     </E>
@@ -136,6 +138,8 @@
     </E>
     <E key="invisiman" value="2" >
     </E>
+    <E key="miniblob" value="1" >
+    </E>
     <E key="noita.fairmod_enemy_corrupted_02" value="2" >
     </E>
     <E key="pebble_physics" value="2" >
@@ -150,11 +154,11 @@
     </E>
     <E key="radioactive_blob_trail" value="1" >
     </E>
-    <E key="rat" value="177" >
+    <E key="rat" value="184" >
     </E>
     <E key="scavenger_glue" value="6" >
     </E>
-    <E key="scavenger_grenade" value="20" >
+    <E key="scavenger_grenade" value="21" >
     </E>
     <E key="scavenger_laser" value="1" >
     </E>
@@ -162,7 +166,7 @@
     </E>
     <E key="scavenger_mine" value="1" >
     </E>
-    <E key="scavenger_smg" value="21" >
+    <E key="scavenger_smg" value="22" >
     </E>
     <E key="shotgunner" value="22" >
     </E>

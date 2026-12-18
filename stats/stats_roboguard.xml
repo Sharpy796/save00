@@ -1,10 +1,10 @@
-<Stats deaths="107" kills="46" player_kills="0" player_projectile_count="0" >
+<Stats deaths="113" kills="52" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="1" >
     </E>
     <E key="NULL | $damage_electricity" value="8" >
     </E>
-    <E key="NULL | $damage_explosion" value="28" >
+    <E key="NULL | $damage_explosion" value="29" >
     </E>
     <E key="NULL | $damage_physicshit" value="3" >
     </E>
@@ -26,7 +26,7 @@
     </E>
     <E key="player | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="48" >
+    <E key="player | $damage_projectile" value="53" >
     </E>
     <E key="player_rng_items | $damage_drill" value="1" >
     </E>
@@ -48,7 +48,7 @@
     </E>
     <E key="drone_mini" value="1" >
     </E>
-    <E key="miniblob" value="6" >
+    <E key="miniblob" value="10" >
     </E>
     <E key="player_ai_hitbox" value="1" >
     </E>
@@ -61,6 +61,10 @@
     <E key="scavenger_smg" value="1" >
     </E>
     <E key="shotgunner" value="2" >
+    </E>
+    <E key="shotgunner_hell" value="1" >
+    </E>
+    <E key="sniper" value="1" >
     </E>
     <E key="swarm_fly" value="2" >
     </E>
