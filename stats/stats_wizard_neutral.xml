@@ -1,10 +1,10 @@
-<Stats deaths="90" kills="12" player_kills="0" player_projectile_count="0" >
+<Stats deaths="91" kills="15" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_drowning" value="2" >
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="1" >
+    <E key="NULL | $damage_explosion" value="2" >
     </E>
     <E key="NULL | $damage_fire" value="5" >
     </E>
@@ -46,6 +46,10 @@
     </E>
   </death_map>
   <kill_map>
+    <E key="acidshooter" value="1" >
+    </E>
+    <E key="fungus" value="2" >
+    </E>
     <E key="longleg" value="1" >
     </E>
     <E key="mosquito" value="1" >

@@ -1,4 +1,4 @@
-<Stats deaths="214" kills="54" player_kills="1" player_projectile_count="0" >
+<Stats deaths="216" kills="54" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="2" >
     </E>
@@ -87,6 +87,8 @@
     <E key="worm_big | worm bite" value="3" >
     </E>
     <E key="worm_mechanical | worm bite" value="1" >
+    </E>
+    <E key="worm_tiny | worm bite" value="2" >
     </E>
   </death_map>
   <kill_map>

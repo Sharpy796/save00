@@ -1,4 +1,4 @@
-<Stats deaths="653" kills="346" player_kills="0" player_projectile_count="0" >
+<Stats deaths="654" kills="346" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="5" >
     </E>
@@ -62,7 +62,7 @@
     </E>
     <E key="slimeshooter | $damage_projectile" value="1" >
     </E>
-    <E key="sniper | $damage_projectile" value="2" >
+    <E key="sniper | $damage_projectile" value="3" >
     </E>
     <E key="valkyrie | $damage_explosion" value="4" >
     </E>

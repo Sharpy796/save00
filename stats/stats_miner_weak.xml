@@ -1,4 +1,4 @@
-<Stats deaths="724" kills="383" player_kills="0" player_projectile_count="0" >
+<Stats deaths="747" kills="386" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -6,7 +6,7 @@
     </E>
     <E key="NULL | $damage_drowning" value="37" >
     </E>
-    <E key="NULL | $damage_electricity" value="3" >
+    <E key="NULL | $damage_electricity" value="5" >
     </E>
     <E key="NULL | $damage_explosion" value="59" >
     </E>
@@ -20,7 +20,7 @@
     </E>
     <E key="NULL | $damage_projectile" value="9" >
     </E>
-    <E key="NULL | $damage_radioactive" value="50" >
+    <E key="NULL | $damage_radioactive" value="52" >
     </E>
     <E key="NULL | $damage_slice" value="2" >
     </E>
@@ -76,13 +76,13 @@
     </E>
     <E key="player | " value="5" >
     </E>
-    <E key="player | $damage_explosion" value="2" >
+    <E key="player | $damage_explosion" value="4" >
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
     <E key="player | $damage_physicshit" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="238" >
+    <E key="player | $damage_projectile" value="253" >
     </E>
     <E key="player | $damage_slice" value="42" >
     </E>
@@ -104,7 +104,7 @@
     </E>
     <E key="worm | worm bite" value="1" >
     </E>
-    <E key="worm_big | worm bite" value="2" >
+    <E key="worm_big | worm bite" value="4" >
     </E>
     <E key="worm_tiny | worm bite" value="3" >
     </E>
@@ -134,7 +134,7 @@
     </E>
     <E key="larva_crawler" value="4" >
     </E>
-    <E key="longleg" value="31" >
+    <E key="longleg" value="33" >
     </E>
     <E key="mexxi_triangle" value="1" >
     </E>
@@ -174,7 +174,7 @@
     </E>
     <E key="zombie_water" value="33" >
     </E>
-    <E key="zombie_weak" value="153" >
+    <E key="zombie_weak" value="154" >
     </E>
   </kill_map>
 </Stats>

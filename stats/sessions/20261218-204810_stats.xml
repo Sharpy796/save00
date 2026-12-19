@@ -1,0 +1,26 @@
+<Stats BUILD_NAME="Noita-Build-Jan 25 2025-15:55:41" >
+  <stats biomes_visited_with_wands="8" damage_taken="54.0869" dead="1" death_count="0" death_pos.x="-35.8608" death_pos.y="5003.77" enemies_killed="354" gold="2989" gold_all="4791" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="52" kicks="95" killed_by="Stevari | projectile" killed_by_extra="" places_visited="8" playtime="6017.8" playtime_str="1:40:17" projectiles_shot="3943" streaks="0" teleports="4" wands_edited="18" world_seed="1676838229" >
+  </stats>
+  <biome_baseline biomes_visited_with_wands="4" damage_taken="8.58353" dead="0" death_count="0" death_pos.x="0" death_pos.y="0" enemies_killed="137" gold="1569" gold_all="2331" gold_infinite="0" healed="0" heart_containers="0" hp="100" items="23" kicks="69" killed_by="" killed_by_extra="" places_visited="4" playtime="2719.65" playtime_str="0:45:19" projectiles_shot="2535" streaks="0" teleports="0" wands_edited="8" world_seed="1676838229" >
+  </biome_baseline>
+  <item_map>
+  </item_map>
+  <biomes_visited>
+    <E key="$biome_coalmine_alt" value="1" >
+    </E>
+    <E key="$biome_desert" value="1" >
+    </E>
+    <E key="$biome_fungicave" value="1" >
+    </E>
+    <E key="$biome_holymountain" value="1" >
+    </E>
+    <E key="$biome_orbroom" value="1" >
+    </E>
+    <E key="$biome_snowcave" value="1" >
+    </E>
+    <E key="$hardmod_biomename_infested_mines" value="1" >
+    </E>
+    <E key="$hardmod_biomename_sand_pits" value="1" >
+    </E>
+  </biomes_visited>
+</Stats>

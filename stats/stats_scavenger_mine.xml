@@ -1,10 +1,10 @@
-<Stats deaths="131" kills="5" player_kills="0" player_projectile_count="0" >
+<Stats deaths="134" kills="5" player_kills="0" player_projectile_count="0" >
   <death_map>
-    <E key="NULL | $damage_drowning" value="1" >
+    <E key="NULL | $damage_drowning" value="2" >
     </E>
     <E key="NULL | $damage_electricity" value="5" >
     </E>
-    <E key="NULL | $damage_explosion" value="9" >
+    <E key="NULL | $damage_explosion" value="10" >
     </E>
     <E key="NULL | $damage_fire" value="27" >
     </E>
@@ -44,7 +44,7 @@
     </E>
     <E key="player | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="36" >
+    <E key="player | $damage_projectile" value="37" >
     </E>
     <E key="player | $damage_radioactive" value="1" >
     </E>

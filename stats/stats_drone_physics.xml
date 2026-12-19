@@ -1,4 +1,4 @@
-<Stats deaths="174" kills="10" player_kills="0" player_projectile_count="0" >
+<Stats deaths="175" kills="11" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | $damage_electricity" value="26" >
     </E>
@@ -16,7 +16,7 @@
     </E>
     <E key="player | $damage_melee" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="27" >
+    <E key="player | $damage_projectile" value="28" >
     </E>
     <E key="player_rng_items | $damage_explosion" value="1" >
     </E>
@@ -28,7 +28,7 @@
   <kill_map>
     <E key="miniblob" value="1" >
     </E>
-    <E key="rat" value="6" >
+    <E key="rat" value="7" >
     </E>
     <E key="sheep" value="1" >
     </E>

@@ -1,4 +1,4 @@
-<Stats deaths="1134" kills="30" player_kills="1" player_projectile_count="0" >
+<Stats deaths="1160" kills="30" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="4" >
     </E>
@@ -8,7 +8,7 @@
     </E>
     <E key="NULL | $damage_electricity" value="1" >
     </E>
-    <E key="NULL | $damage_explosion" value="39" >
+    <E key="NULL | $damage_explosion" value="41" >
     </E>
     <E key="NULL | $damage_fire" value="92" >
     </E>
@@ -64,13 +64,13 @@
     </E>
     <E key="hisii_minecart_weak | $damage_projectile" value="1" >
     </E>
-    <E key="longleg | $damage_melee" value="17" >
+    <E key="longleg | $damage_melee" value="18" >
     </E>
     <E key="mexxi | $damage_projectile" value="1" >
     </E>
     <E key="mimic_explosive_box | $damage_melee" value="2" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="95" >
+    <E key="miner_weak | $damage_explosion" value="96" >
     </E>
     <E key="miner_weak | $damage_melee" value="56" >
     </E>
@@ -82,9 +82,9 @@
     </E>
     <E key="player | $damage_physicshit" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="270" >
+    <E key="player | $damage_projectile" value="273" >
     </E>
-    <E key="player | $damage_slice" value="98" >
+    <E key="player | $damage_slice" value="114" >
     </E>
     <E key="player | $graham_name_bramball" value="1" >
     </E>
@@ -104,7 +104,7 @@
     </E>
     <E key="shotgunner_weak | $damage_melee" value="16" >
     </E>
-    <E key="shotgunner_weak | $damage_projectile" value="127" >
+    <E key="shotgunner_weak | $damage_projectile" value="128" >
     </E>
     <E key="slimeshooter_weak | $damage_explosion" value="2" >
     </E>
@@ -112,7 +112,7 @@
     </E>
     <E key="slimeshooter_weak | $damage_projectile" value="32" >
     </E>
-    <E key="worm | worm bite" value="3" >
+    <E key="worm | worm bite" value="5" >
     </E>
     <E key="worm_big | worm bite" value="2" >
     </E>

@@ -1,8 +1,8 @@
-<Stats deaths="2824" kills="0" player_kills="0" player_projectile_count="0" >
+<Stats deaths="2855" kills="0" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="2" >
     </E>
-    <E key="NULL | $damage_electricity" value="120" >
+    <E key="NULL | $damage_electricity" value="131" >
     </E>
     <E key="NULL | $damage_explosion" value="61" >
     </E>
@@ -56,9 +56,9 @@
     </E>
     <E key="miniblob | $damage_melee" value="12" >
     </E>
-    <E key="necromancer_shop | $damage_explosion" value="65" >
+    <E key="necromancer_shop | $damage_explosion" value="76" >
     </E>
-    <E key="necromancer_shop | $damage_projectile" value="8" >
+    <E key="necromancer_shop | $damage_projectile" value="9" >
     </E>
     <E key="necromancer_super | $damage_explosion" value="27" >
     </E>
@@ -88,11 +88,11 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="242" >
+    <E key="player | $damage_projectile" value="243" >
     </E>
     <E key="player | $damage_radioactive" value="17" >
     </E>
-    <E key="player | $damage_slice" value="24" >
+    <E key="player | $damage_slice" value="25" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="5" >
     </E>
@@ -111,6 +111,8 @@
     <E key="scavenger_leader | $damage_projectile" value="3" >
     </E>
     <E key="scavenger_plasma | $damage_projectile" value="2" >
+    </E>
+    <E key="shaman | $damage_projectile" value="2" >
     </E>
     <E key="shark | worm bite" value="12" >
     </E>
@@ -132,7 +134,7 @@
     </E>
     <E key="wizard_tele | $damage_projectile" value="2" >
     </E>
-    <E key="workshop_areadamage | $damage_holy_mountains_curse" value="1670" >
+    <E key="workshop_areadamage | $damage_holy_mountains_curse" value="1674" >
     </E>
     <E key="worm | worm bite" value="3" >
     </E>

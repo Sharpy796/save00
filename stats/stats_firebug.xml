@@ -1,20 +1,20 @@
-<Stats deaths="1091" kills="76" player_kills="0" player_projectile_count="0" >
+<Stats deaths="1159" kills="77" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="3" >
     </E>
     <E key="NULL | " value="7" >
     </E>
-    <E key="NULL | $damage_drowning" value="56" >
+    <E key="NULL | $damage_drowning" value="57" >
     </E>
-    <E key="NULL | $damage_electricity" value="27" >
+    <E key="NULL | $damage_electricity" value="29" >
     </E>
-    <E key="NULL | $damage_explosion" value="120" >
+    <E key="NULL | $damage_explosion" value="129" >
     </E>
-    <E key="NULL | $damage_physicshit" value="44" >
+    <E key="NULL | $damage_physicshit" value="45" >
     </E>
     <E key="NULL | $damage_projectile" value="2" >
     </E>
-    <E key="NULL | $damage_water" value="12" >
+    <E key="NULL | $damage_water" value="19" >
     </E>
     <E key="NULL | damage from material: (Vanilla) Water" value="9" >
     </E>
@@ -24,9 +24,11 @@
     </E>
     <E key="NULL | damage from material: Poison" value="1" >
     </E>
-    <E key="NULL | damage from material: Water" value="51" >
+    <E key="NULL | damage from material: Water" value="57" >
     </E>
-    <E key="NULL | damage from material: acid" value="1" >
+    <E key="NULL | damage from material: acid" value="2" >
+    </E>
+    <E key="acidshooter | $damage_projectile" value="1" >
     </E>
     <E key="archer | $damage_projectile" value="2" >
     </E>
@@ -80,17 +82,17 @@
     </E>
     <E key="player | $damage_electricity" value="26" >
     </E>
-    <E key="player | $damage_explosion" value="26" >
+    <E key="player | $damage_explosion" value="29" >
     </E>
     <E key="player | $damage_fire" value="4" >
     </E>
     <E key="player | $damage_ice" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="256" >
+    <E key="player | $damage_projectile" value="273" >
     </E>
     <E key="player | $damage_rock_curse" value="50" >
     </E>
-    <E key="player | $damage_slice" value="71" >
+    <E key="player | $damage_slice" value="90" >
     </E>
     <E key="player | $spell_apotheosis_electrosphere_name" value="2" >
     </E>
@@ -119,6 +121,8 @@
     <E key="triangle_gem | $damage_projectile" value="1" >
     </E>
     <E key="whisp_big | $damage_fire" value="2" >
+    </E>
+    <E key="wizard_dark | $damage_projectile" value="1" >
     </E>
     <E key="wizard_tele | $damage_projectile" value="1" >
     </E>
@@ -152,7 +156,7 @@
     </E>
     <E key="shotgunner" value="3" >
     </E>
-    <E key="slimeshooter" value="1" >
+    <E key="slimeshooter" value="2" >
     </E>
     <E key="whisp" value="22" >
     </E>

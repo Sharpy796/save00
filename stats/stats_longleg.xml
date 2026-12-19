@@ -1,20 +1,20 @@
-<Stats deaths="2888" kills="52" player_kills="1" player_projectile_count="0" >
+<Stats deaths="2933" kills="53" player_kills="1" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="5" >
     </E>
     <E key="NULL | " value="21" >
     </E>
-    <E key="NULL | $damage_drowning" value="116" >
+    <E key="NULL | $damage_drowning" value="119" >
     </E>
     <E key="NULL | $damage_electricity" value="19" >
     </E>
     <E key="NULL | $damage_explosion" value="175" >
     </E>
-    <E key="NULL | $damage_fire" value="296" >
+    <E key="NULL | $damage_fire" value="298" >
     </E>
     <E key="NULL | $damage_melee" value="9" >
     </E>
-    <E key="NULL | $damage_physicshit" value="98" >
+    <E key="NULL | $damage_physicshit" value="100" >
     </E>
     <E key="NULL | $damage_plasmabeam" value="1" >
     </E>
@@ -52,13 +52,15 @@
     </E>
     <E key="NULL | damage from material: lava" value="11" >
     </E>
-    <E key="NULL | damage from material: toxic gas" value="6" >
+    <E key="NULL | damage from material: toxic gas" value="7" >
     </E>
     <E key="NULL | damage from material: toxic rock" value="15" >
     </E>
     <E key="NULL | damage from material: weak acid" value="2" >
     </E>
     <E key="NULL | damage from mbutterial: acid" value="1" >
+    </E>
+    <E key="acidshooter_weak | $damage_projectile" value="1" >
     </E>
     <E key="axeman | $damage_melee" value="6" >
     </E>
@@ -142,7 +144,7 @@
     </E>
     <E key="miner_boss | $damage_melee" value="1" >
     </E>
-    <E key="miner_weak | $damage_explosion" value="21" >
+    <E key="miner_weak | $damage_explosion" value="23" >
     </E>
     <E key="miner_weak | $damage_melee" value="10" >
     </E>
@@ -164,7 +166,7 @@
     </E>
     <E key="player | $damage_electricity" value="3" >
     </E>
-    <E key="player | $damage_explosion" value="53" >
+    <E key="player | $damage_explosion" value="59" >
     </E>
     <E key="player | $damage_fire" value="12" >
     </E>
@@ -174,11 +176,11 @@
     </E>
     <E key="player | $damage_physicshit" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="1089" >
+    <E key="player | $damage_projectile" value="1112" >
     </E>
     <E key="player | $damage_rock_curse" value="88" >
     </E>
-    <E key="player | $damage_slice" value="87" >
+    <E key="player | $damage_slice" value="90" >
     </E>
     <E key="player | $perkname_graham_zaptap" value="3" >
     </E>
@@ -248,7 +250,7 @@
     </E>
     <E key="workshop_areadamage | $damage_holy_mountains_curse" value="267" >
     </E>
-    <E key="worm | worm bite" value="13" >
+    <E key="worm | worm bite" value="15" >
     </E>
     <E key="worm_tiny | worm bite" value="4" >
     </E>
@@ -292,7 +294,7 @@
     </E>
     <E key="zombie_water" value="2" >
     </E>
-    <E key="zombie_weak" value="17" >
+    <E key="zombie_weak" value="18" >
     </E>
   </kill_map>
 </Stats>

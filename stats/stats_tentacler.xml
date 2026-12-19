@@ -1,4 +1,4 @@
-<Stats deaths="185" kills="68" player_kills="0" player_projectile_count="0" >
+<Stats deaths="191" kills="69" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="NULL | " value="3" >
     </E>
@@ -10,6 +10,8 @@
     </E>
     <E key="NULL | $damage_fire" value="8" >
     </E>
+    <E key="NULL | $damage_melee" value="1" >
+    </E>
     <E key="NULL | $damage_physicshit" value="5" >
     </E>
     <E key="NULL | $damage_projectile" value="1" >
@@ -20,9 +22,9 @@
     </E>
     <E key="NULL | damage from material: Cursed rock" value="1" >
     </E>
-    <E key="NULL | damage from material: acid" value="1" >
+    <E key="NULL | damage from material: acid" value="2" >
     </E>
-    <E key="NULL | damage from material: lava" value="1" >
+    <E key="NULL | damage from material: lava" value="2" >
     </E>
     <E key="NULL | damage from material: toxic rock" value="7" >
     </E>
@@ -44,7 +46,7 @@
     </E>
     <E key="player | $damage_melee" value="2" >
     </E>
-    <E key="player | $damage_projectile" value="86" >
+    <E key="player | $damage_projectile" value="89" >
     </E>
     <E key="player | $damage_slice" value="9" >
     </E>
@@ -90,7 +92,7 @@
     </E>
     <E key="potion_alchemist" value="2" >
     </E>
-    <E key="rat" value="11" >
+    <E key="rat" value="12" >
     </E>
     <E key="scavenger_glue" value="1" >
     </E>

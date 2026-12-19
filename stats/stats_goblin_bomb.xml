@@ -1,4 +1,4 @@
-<Stats deaths="300" kills="28" player_kills="0" player_projectile_count="0" >
+<Stats deaths="308" kills="28" player_kills="0" player_projectile_count="0" >
   <death_map>
     <E key="011000011a9632a8_base | " value="1" >
     </E>
@@ -6,9 +6,9 @@
     </E>
     <E key="NULL | $damage_drowning" value="6" >
     </E>
-    <E key="NULL | $damage_electricity" value="2" >
+    <E key="NULL | $damage_electricity" value="3" >
     </E>
-    <E key="NULL | $damage_explosion" value="46" >
+    <E key="NULL | $damage_explosion" value="47" >
     </E>
     <E key="NULL | $damage_physicshit" value="13" >
     </E>
@@ -20,9 +20,11 @@
     </E>
     <E key="NULL | damage from material: acid" value="3" >
     </E>
-    <E key="NULL | damage from material: lava" value="9" >
+    <E key="NULL | damage from material: lava" value="11" >
     </E>
     <E key="ant | $damage_melee" value="1" >
+    </E>
+    <E key="bat | $damage_melee" value="1" >
     </E>
     <E key="bigfirebug | $damage_fire" value="2" >
     </E>
@@ -56,11 +58,11 @@
     </E>
     <E key="player | $damage_plasmabeam" value="1" >
     </E>
-    <E key="player | $damage_projectile" value="58" >
+    <E key="player | $damage_projectile" value="59" >
     </E>
     <E key="player | $damage_rock_curse" value="9" >
     </E>
-    <E key="player | $damage_slice" value="19" >
+    <E key="player | $damage_slice" value="21" >
     </E>
     <E key="player | chop!" value="4" >
     </E>
